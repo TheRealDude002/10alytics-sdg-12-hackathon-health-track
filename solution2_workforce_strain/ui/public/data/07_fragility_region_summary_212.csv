@@ -1,0 +1,213 @@
+system_id,system_name,system_code,country_name,who_region,income_group,healthcare_model,mean_fragility_waste_score_0_100_across_years_2019_2024_annual_avg_inputs,min_score,max_score,n_years,region_rank_1_is_worst
+176,China Region 04,CHN-R04,China,Western Pacific Region,Upper middle income,National Health Insurance,91.150855,79.91674,100.0,6,1
+5,United Kingdom Region 05,GBR-R05,United Kingdom,European Region,High income,Beveridge,75.918724,69.046161,87.314815,6,2
+7,United Kingdom Region 07,GBR-R07,United Kingdom,European Region,High income,Beveridge,75.617885,63.977731,89.576606,6,3
+174,China Region 02,CHN-R02,China,Western Pacific Region,Upper middle income,National Health Insurance,73.910888,65.237692,82.4586,6,4
+175,China Region 03,CHN-R03,China,Western Pacific Region,Upper middle income,National Health Insurance,73.894426,69.515673,82.950474,6,5
+157,South Korea Region 05,KOR-R05,South Korea,Western Pacific Region,High income,National Health Insurance,70.296625,52.503417,77.750458,6,6
+8,United Kingdom Region 08,GBR-R08,United Kingdom,European Region,High income,Beveridge,68.344967,58.102658,87.406151,6,7
+27,France Region 07,FRA-R07,France,European Region,High income,Bismarck,68.044756,56.286935,84.408209,6,8
+173,China Region 01,CHN-R01,China,Western Pacific Region,Upper middle income,National Health Insurance,67.735485,63.270904,77.36856,6,9
+108,Italy Region 08,ITA-R08,Italy,European Region,High income,Beveridge,65.776205,51.648273,74.211686,6,10
+206,Malawi Region 02,MWI-R02,Malawi,African Region,Low income,Beveridge,63.35844,46.166408,80.30511,6,11
+198,Ethiopia Region 02,ETH-R02,Ethiopia,African Region,Low income,Out-of-Pocket Led,61.938395,48.647398,76.939554,6,12
+1,United Kingdom Region 01,GBR-R01,United Kingdom,European Region,High income,Beveridge,60.839964,54.284553,70.815869,6,13
+149,Japan Region 05,JPN-R05,Japan,Western Pacific Region,High income,Bismarck,57.966805,52.431318,64.355874,6,14
+158,South Korea Region 06,KOR-R06,South Korea,Western Pacific Region,High income,National Health Insurance,57.858068,48.594896,63.616447,6,15
+211,Rwanda Region 03,RWA-R03,Rwanda,African Region,Low income,National Health Insurance,57.071209,48.829086,73.817266,6,16
+204,Uganda Region 04,UGA-R04,Uganda,African Region,Low income,Out-of-Pocket Led,56.189082,30.756717,72.220231,6,17
+160,South Korea Region 08,KOR-R08,South Korea,Western Pacific Region,High income,National Health Insurance,55.920067,46.975359,64.93874,6,18
+154,South Korea Region 02,KOR-R02,South Korea,Western Pacific Region,High income,National Health Insurance,55.910376,53.491379,61.180756,6,19
+63,Sweden Region 03,SWE-R03,Sweden,European Region,High income,Beveridge,55.526984,43.683761,78.779094,6,20
+55,Switzerland Region 03,CHE-R03,Switzerland,European Region,High income,Bismarck,54.972839,41.184925,71.370662,6,21
+152,Japan Region 08,JPN-R08,Japan,Western Pacific Region,High income,Bismarck,54.926081,45.19259,65.570866,6,22
+194,Egypt Region 02,EGY-R02,Egypt,Eastern Mediterranean Region,Lower middle income,Out-of-Pocket Led,54.575137,41.97173,68.550089,6,23
+12,United Kingdom Region 12,GBR-R12,United Kingdom,European Region,High income,Beveridge,54.45329,42.972442,68.724387,6,24
+30,Germany Region 02,DEU-R02,Germany,European Region,High income,Bismarck,54.100885,47.623637,59.545235,6,25
+156,South Korea Region 04,KOR-R04,South Korea,Western Pacific Region,High income,National Health Insurance,53.811704,42.580588,69.467194,6,26
+107,Italy Region 07,ITA-R07,Italy,European Region,High income,Beveridge,52.791128,44.912383,61.538022,6,27
+32,Germany Region 04,DEU-R04,Germany,European Region,High income,Bismarck,51.645307,42.921653,70.682147,6,28
+3,United Kingdom Region 03,GBR-R03,United Kingdom,European Region,High income,Beveridge,51.167846,36.722864,64.088515,6,29
+145,Japan Region 01,JPN-R01,Japan,Western Pacific Region,High income,Bismarck,51.047173,44.174573,60.075246,6,30
+136,Australia Region 08,AUS-R08,Australia,Western Pacific Region,High income,National Health Insurance,50.949124,32.226344,67.821444,6,31
+150,Japan Region 06,JPN-R06,Japan,Western Pacific Region,High income,Bismarck,50.932766,39.524208,60.34857,6,32
+192,Kenya Region 04,KEN-R04,Kenya,African Region,Lower middle income,National Health Insurance,50.888102,40.033126,57.489839,6,33
+116,United States Region 08,USA-R08,United States,Region of the Americas,High income,Private Insurance Led,50.603259,46.689835,55.331116,6,34
+89,Finland Region 05,FIN-R05,Finland,European Region,High income,Beveridge,50.331256,34.151335,67.163506,6,35
+181,India Region 01,IND-R01,India,South-East Asia Region,Lower middle income,Out-of-Pocket Led,50.304126,39.660613,65.063851,6,36
+210,Rwanda Region 02,RWA-R02,Rwanda,African Region,Low income,National Health Insurance,50.131487,44.978396,52.872095,6,37
+4,United Kingdom Region 04,GBR-R04,United Kingdom,European Region,High income,Beveridge,50.082118,29.345456,61.251818,6,38
+109,United States Region 01,USA-R01,United States,Region of the Americas,High income,Private Insurance Led,50.036677,40.011066,59.417533,6,39
+65,Sweden Region 05,SWE-R05,Sweden,European Region,High income,Beveridge,49.451536,31.384935,68.298609,6,40
+123,Canada Region 03,CAN-R03,Canada,Region of the Americas,High income,National Health Insurance,49.423794,37.377314,76.462065,6,41
+189,Kenya Region 01,KEN-R01,Kenya,African Region,Lower middle income,National Health Insurance,49.253558,43.906728,57.835586,6,42
+36,Germany Region 08,DEU-R08,Germany,European Region,High income,Bismarck,48.457419,40.349815,66.671454,6,43
+33,Germany Region 05,DEU-R05,Germany,European Region,High income,Bismarck,48.195379,44.248937,57.076409,6,44
+51,Austria Region 07,AUT-R07,Austria,European Region,High income,Bismarck,47.46384,40.885195,56.47669,6,45
+134,Australia Region 06,AUS-R06,Australia,Western Pacific Region,High income,National Health Insurance,47.35577,31.068625,68.005925,6,46
+153,South Korea Region 01,KOR-R01,South Korea,Western Pacific Region,High income,National Health Insurance,47.32007,42.018176,54.87163,6,47
+105,Italy Region 05,ITA-R05,Italy,European Region,High income,Beveridge,47.308272,38.952375,57.323228,6,48
+10,United Kingdom Region 10,GBR-R10,United Kingdom,European Region,High income,Beveridge,47.118614,31.789073,54.823798,6,49
+188,Nigeria Region 04,NGA-R04,Nigeria,African Region,Lower middle income,Out-of-Pocket Led,46.353036,35.840355,56.51326,6,50
+34,Germany Region 06,DEU-R06,Germany,European Region,High income,Bismarck,46.114398,39.244433,56.967944,6,51
+147,Japan Region 03,JPN-R03,Japan,Western Pacific Region,High income,Bismarck,46.10241,35.766373,62.535718,6,52
+61,Sweden Region 01,SWE-R01,Sweden,European Region,High income,Beveridge,45.518329,31.429908,52.892863,6,53
+64,Sweden Region 04,SWE-R04,Sweden,European Region,High income,Beveridge,44.753563,38.078973,51.301556,6,54
+6,United Kingdom Region 06,GBR-R06,United Kingdom,European Region,High income,Beveridge,44.555849,29.305623,54.194001,6,55
+25,France Region 05,FRA-R05,France,European Region,High income,Bismarck,44.369538,36.883067,59.081726,6,56
+24,France Region 04,FRA-R04,France,European Region,High income,Bismarck,44.259739,32.464178,54.978394,6,57
+86,Finland Region 02,FIN-R02,Finland,European Region,High income,Beveridge,44.157648,35.79686,59.207618,6,58
+133,Australia Region 05,AUS-R05,Australia,Western Pacific Region,High income,National Health Insurance,43.742706,34.537767,56.045337,6,59
+191,Kenya Region 03,KEN-R03,Kenya,African Region,Lower middle income,National Health Insurance,43.168103,29.56965,51.180949,6,60
+205,Malawi Region 01,MWI-R01,Malawi,African Region,Low income,Beveridge,42.934647,35.007582,58.163867,6,61
+187,Nigeria Region 03,NGA-R03,Nigeria,African Region,Lower middle income,Out-of-Pocket Led,42.808986,29.014237,57.049033,6,62
+125,Canada Region 05,CAN-R05,Canada,Region of the Americas,High income,National Health Insurance,42.079535,32.297523,49.196232,6,63
+48,Austria Region 04,AUT-R04,Austria,European Region,High income,Bismarck,42.035537,33.832075,54.5366,6,64
+183,India Region 03,IND-R03,India,South-East Asia Region,Lower middle income,Out-of-Pocket Led,41.835534,32.885305,52.828409,6,65
+99,Spain Region 07,ESP-R07,Spain,European Region,High income,Beveridge,41.773543,18.965316,58.507164,6,66
+155,South Korea Region 03,KOR-R03,South Korea,Western Pacific Region,High income,National Health Insurance,41.512529,30.028738,48.530594,6,67
+96,Spain Region 04,ESP-R04,Spain,European Region,High income,Beveridge,41.374248,31.58927,59.402641,6,68
+69,Norway Region 01,NOR-R01,Norway,European Region,High income,Beveridge,41.347476,32.091246,52.292873,6,69
+102,Italy Region 02,ITA-R02,Italy,European Region,High income,Beveridge,41.285146,32.040128,46.217095,6,70
+148,Japan Region 04,JPN-R04,Japan,Western Pacific Region,High income,Bismarck,40.863262,32.769654,46.243935,6,71
+31,Germany Region 03,DEU-R03,Germany,European Region,High income,Bismarck,40.309442,32.725049,49.378787,6,72
+124,Canada Region 04,CAN-R04,Canada,Region of the Americas,High income,National Health Insurance,40.211552,34.703228,45.128935,6,73
+35,Germany Region 07,DEU-R07,Germany,European Region,High income,Bismarck,40.091126,34.498195,56.874733,6,74
+120,United States Region 12,USA-R12,United States,Region of the Americas,High income,Private Insurance Led,40.072091,31.778052,47.57482,6,75
+163,Brazil Region 03,BRA-R03,Brazil,Region of the Americas,Upper middle income,Beveridge,39.973175,32.406632,45.02769,6,76
+20,Ireland Region 08,IRL-R08,Ireland,European Region,High income,Beveridge,39.728546,31.80431,47.456374,6,77
+151,Japan Region 07,JPN-R07,Japan,Western Pacific Region,High income,Bismarck,39.628748,34.959302,45.807891,6,78
+144,New Zealand Region 08,NZL-R08,New Zealand,Western Pacific Region,High income,Beveridge,39.578269,34.760402,45.617582,6,79
+14,Ireland Region 02,IRL-R02,Ireland,European Region,High income,Beveridge,39.571822,28.436078,51.529277,6,80
+122,Canada Region 02,CAN-R02,Canada,Region of the Americas,High income,National Health Insurance,39.492787,33.287502,46.789933,6,81
+40,Netherlands Region 04,NLD-R04,Netherlands,European Region,High income,Bismarck,39.363656,26.319361,51.574872,6,82
+143,New Zealand Region 07,NZL-R07,New Zealand,Western Pacific Region,High income,Beveridge,39.224273,19.868796,63.687437,6,83
+50,Austria Region 06,AUT-R06,Austria,European Region,High income,Bismarck,39.158778,30.773552,55.329472,6,84
+164,Brazil Region 04,BRA-R04,Brazil,Region of the Americas,Upper middle income,Beveridge,39.061953,29.720158,41.69518,6,85
+41,Netherlands Region 05,NLD-R05,Netherlands,European Region,High income,Bismarck,38.915827,29.998836,45.759377,6,86
+28,France Region 08,FRA-R08,France,European Region,High income,Bismarck,38.900044,27.369851,48.771244,6,87
+100,Spain Region 08,ESP-R08,Spain,European Region,High income,Beveridge,38.811654,30.562661,46.80451,6,88
+146,Japan Region 02,JPN-R02,Japan,Western Pacific Region,High income,Bismarck,38.791776,32.300738,43.676641,6,89
+121,Canada Region 01,CAN-R01,Canada,Region of the Americas,High income,National Health Insurance,38.687123,29.725779,44.279828,6,90
+135,Australia Region 07,AUS-R07,Australia,Western Pacific Region,High income,National Health Insurance,38.671299,17.874351,53.146694,6,91
+52,Austria Region 08,AUT-R08,Austria,European Region,High income,Bismarck,38.664869,27.613554,54.160372,6,92
+101,Italy Region 01,ITA-R01,Italy,European Region,High income,Beveridge,38.554576,25.015947,53.978887,6,93
+84,Denmark Region 08,DNK-R08,Denmark,European Region,High income,Beveridge,38.55323,27.849944,47.719409,6,94
+184,India Region 04,IND-R04,India,South-East Asia Region,Lower middle income,Out-of-Pocket Led,38.351764,33.236399,47.635993,6,95
+95,Spain Region 03,ESP-R03,Spain,European Region,High income,Beveridge,38.140582,27.128502,51.903821,6,96
+197,Ethiopia Region 01,ETH-R01,Ethiopia,African Region,Low income,Out-of-Pocket Led,38.073554,22.025437,44.711633,6,97
+162,Brazil Region 02,BRA-R02,Brazil,Region of the Americas,Upper middle income,Beveridge,37.865472,30.037364,48.681899,6,98
+140,New Zealand Region 04,NZL-R04,New Zealand,Western Pacific Region,High income,Beveridge,37.659747,31.947728,44.377212,6,99
+29,Germany Region 01,DEU-R01,Germany,European Region,High income,Bismarck,37.56261,29.058453,49.534536,6,100
+23,France Region 03,FRA-R03,France,European Region,High income,Bismarck,37.555927,32.958499,44.19599,6,101
+168,Mexico Region 04,MEX-R04,Mexico,Region of the Americas,Upper middle income,Bismarck,37.428527,29.812237,45.446277,6,102
+73,Norway Region 05,NOR-R05,Norway,European Region,High income,Beveridge,37.383226,29.317927,47.948107,6,103
+93,Spain Region 01,ESP-R01,Spain,European Region,High income,Beveridge,37.148113,32.666322,42.983321,6,104
+110,United States Region 02,USA-R02,United States,Region of the Americas,High income,Private Insurance Led,37.094191,23.69928,48.643459,6,105
+74,Norway Region 06,NOR-R06,Norway,European Region,High income,Beveridge,36.956099,19.944923,50.930897,6,106
+190,Kenya Region 02,KEN-R02,Kenya,African Region,Lower middle income,National Health Insurance,36.698237,27.955439,42.688659,6,107
+118,United States Region 10,USA-R10,United States,Region of the Americas,High income,Private Insurance Led,36.601814,30.237992,47.883778,6,108
+15,Ireland Region 03,IRL-R03,Ireland,European Region,High income,Beveridge,36.483952,29.261551,43.332073,6,109
+18,Ireland Region 06,IRL-R06,Ireland,European Region,High income,Beveridge,36.373349,19.994074,52.781554,6,110
+127,Canada Region 07,CAN-R07,Canada,Region of the Americas,High income,National Health Insurance,36.346958,28.690318,39.214601,6,111
+138,New Zealand Region 02,NZL-R02,New Zealand,Western Pacific Region,High income,Beveridge,36.141081,23.836882,46.928203,6,112
+182,India Region 02,IND-R02,India,South-East Asia Region,Lower middle income,Out-of-Pocket Led,36.055191,28.395218,46.521147,6,113
+38,Netherlands Region 02,NLD-R02,Netherlands,European Region,High income,Bismarck,36.02972,25.020567,42.890488,6,114
+68,Sweden Region 08,SWE-R08,Sweden,European Region,High income,Beveridge,35.833118,20.634354,48.020571,6,115
+159,South Korea Region 07,KOR-R07,South Korea,Western Pacific Region,High income,National Health Insurance,35.444818,27.703868,40.598369,6,116
+70,Norway Region 02,NOR-R02,Norway,European Region,High income,Beveridge,35.424058,25.38686,48.293992,6,117
+47,Austria Region 03,AUT-R03,Austria,European Region,High income,Bismarck,35.416777,24.125827,50.945934,6,118
+200,Ethiopia Region 04,ETH-R04,Ethiopia,African Region,Low income,Out-of-Pocket Led,35.168955,20.950119,46.329703,6,119
+82,Denmark Region 06,DNK-R06,Denmark,European Region,High income,Beveridge,34.696039,27.984209,42.824572,6,120
+57,Switzerland Region 05,CHE-R05,Switzerland,European Region,High income,Bismarck,34.675384,24.463178,46.308284,6,121
+193,Egypt Region 01,EGY-R01,Egypt,Eastern Mediterranean Region,Lower middle income,Out-of-Pocket Led,34.111203,24.711389,39.412461,6,122
+83,Denmark Region 07,DNK-R07,Denmark,European Region,High income,Beveridge,33.965992,16.953428,47.845366,6,123
+85,Finland Region 01,FIN-R01,Finland,European Region,High income,Beveridge,33.78892,23.211979,46.862555,6,124
+2,United Kingdom Region 02,GBR-R02,United Kingdom,European Region,High income,Beveridge,33.661045,22.732694,45.861456,6,125
+11,United Kingdom Region 11,GBR-R11,United Kingdom,European Region,High income,Beveridge,33.623596,23.356175,43.244872,6,126
+141,New Zealand Region 05,NZL-R05,New Zealand,Western Pacific Region,High income,Beveridge,33.557583,25.318781,42.443581,6,127
+9,United Kingdom Region 09,GBR-R09,United Kingdom,European Region,High income,Beveridge,33.27819,25.579226,41.026935,6,128
+53,Switzerland Region 01,CHE-R01,Switzerland,European Region,High income,Bismarck,33.248852,25.601992,43.661962,6,129
+94,Spain Region 02,ESP-R02,Spain,European Region,High income,Beveridge,33.136853,20.318098,42.905406,6,130
+201,Uganda Region 01,UGA-R01,Uganda,African Region,Low income,Out-of-Pocket Led,33.004689,25.198941,42.281013,6,131
+112,United States Region 04,USA-R04,United States,Region of the Americas,High income,Private Insurance Led,32.714831,24.666448,42.262286,6,132
+97,Spain Region 05,ESP-R05,Spain,European Region,High income,Beveridge,32.57753,25.921039,39.797381,6,133
+71,Norway Region 03,NOR-R03,Norway,European Region,High income,Beveridge,32.563409,29.847228,36.108704,6,134
+42,Netherlands Region 06,NLD-R06,Netherlands,European Region,High income,Bismarck,32.235521,23.978058,44.465588,6,135
+161,Brazil Region 01,BRA-R01,Brazil,Region of the Americas,Upper middle income,Beveridge,32.041401,20.631914,43.583711,6,136
+49,Austria Region 05,AUT-R05,Austria,European Region,High income,Bismarck,32.018149,21.370755,44.509144,6,137
+128,Canada Region 08,CAN-R08,Canada,Region of the Americas,High income,National Health Insurance,31.83315,25.379554,47.045101,6,138
+167,Mexico Region 03,MEX-R03,Mexico,Region of the Americas,Upper middle income,Bismarck,31.81573,13.987168,48.08128,6,139
+113,United States Region 05,USA-R05,United States,Region of the Americas,High income,Private Insurance Led,31.559084,16.727173,48.458251,6,140
+119,United States Region 11,USA-R11,United States,Region of the Americas,High income,Private Insurance Led,31.502619,27.085776,36.16447,6,141
+79,Denmark Region 03,DNK-R03,Denmark,European Region,High income,Beveridge,31.306449,18.439039,39.151465,6,142
+142,New Zealand Region 06,NZL-R06,New Zealand,Western Pacific Region,High income,Beveridge,31.18392,23.63159,42.194748,6,143
+90,Finland Region 06,FIN-R06,Finland,European Region,High income,Beveridge,31.180943,21.127693,38.376488,6,144
+75,Norway Region 07,NOR-R07,Norway,European Region,High income,Beveridge,31.050983,14.805629,42.936885,6,145
+78,Denmark Region 02,DNK-R02,Denmark,European Region,High income,Beveridge,31.050845,24.753016,38.741941,6,146
+208,Malawi Region 04,MWI-R04,Malawi,African Region,Low income,Beveridge,30.979237,17.321688,38.304908,6,147
+115,United States Region 07,USA-R07,United States,Region of the Americas,High income,Private Insurance Led,30.91645,20.895112,46.30044,6,148
+106,Italy Region 06,ITA-R06,Italy,European Region,High income,Beveridge,30.662057,17.096031,42.805736,6,149
+54,Switzerland Region 02,CHE-R02,Switzerland,European Region,High income,Bismarck,30.64228,20.620765,45.255523,6,150
+92,Finland Region 08,FIN-R08,Finland,European Region,High income,Beveridge,30.30182,22.485789,36.70487,6,151
+91,Finland Region 07,FIN-R07,Finland,European Region,High income,Beveridge,30.175534,20.804409,42.124722,6,152
+21,France Region 01,FRA-R01,France,European Region,High income,Bismarck,30.110488,25.081606,35.693481,6,153
+212,Rwanda Region 04,RWA-R04,Rwanda,African Region,Low income,National Health Insurance,30.108323,16.485304,41.528013,6,154
+16,Ireland Region 04,IRL-R04,Ireland,European Region,High income,Beveridge,29.82971,19.722762,46.213199,6,155
+58,Switzerland Region 06,CHE-R06,Switzerland,European Region,High income,Bismarck,29.329718,18.40981,35.361759,6,156
+137,New Zealand Region 01,NZL-R01,New Zealand,Western Pacific Region,High income,Beveridge,29.314902,17.475435,41.296136,6,157
+59,Switzerland Region 07,CHE-R07,Switzerland,European Region,High income,Bismarck,29.241275,22.394252,36.149361,6,158
+170,Türkiye Region 02,TUR-R02,Türkiye,European Region,Upper middle income,Bismarck,28.912132,17.398155,39.099089,6,159
+165,Mexico Region 01,MEX-R01,Mexico,Region of the Americas,Upper middle income,Bismarck,28.89736,21.941865,48.214138,6,160
+104,Italy Region 04,ITA-R04,Italy,European Region,High income,Beveridge,28.849503,23.544542,34.804827,6,161
+22,France Region 02,FRA-R02,France,European Region,High income,Bismarck,28.759545,13.250503,43.090521,6,162
+172,Türkiye Region 04,TUR-R04,Türkiye,European Region,Upper middle income,Bismarck,28.705168,13.510501,46.748704,6,163
+44,Netherlands Region 08,NLD-R08,Netherlands,European Region,High income,Bismarck,28.505021,24.724325,35.027544,6,164
+180,South Africa Region 04,ZAF-R04,South Africa,African Region,Upper middle income,Beveridge,28.485775,10.223424,35.407986,6,165
+19,Ireland Region 07,IRL-R07,Ireland,European Region,High income,Beveridge,28.419684,20.897165,36.826692,6,166
+81,Denmark Region 05,DNK-R05,Denmark,European Region,High income,Beveridge,28.398717,16.647268,34.921277,6,167
+131,Australia Region 03,AUS-R03,Australia,Western Pacific Region,High income,National Health Insurance,28.35393,18.178864,40.563006,6,168
+13,Ireland Region 01,IRL-R01,Ireland,European Region,High income,Beveridge,28.201083,21.849765,33.408611,6,169
+203,Uganda Region 03,UGA-R03,Uganda,African Region,Low income,Out-of-Pocket Led,28.067564,21.278203,36.449894,6,170
+62,Sweden Region 02,SWE-R02,Sweden,European Region,High income,Beveridge,27.868601,18.24663,39.586891,6,171
+43,Netherlands Region 07,NLD-R07,Netherlands,European Region,High income,Bismarck,27.847848,21.38336,36.37613,6,172
+199,Ethiopia Region 03,ETH-R03,Ethiopia,African Region,Low income,Out-of-Pocket Led,27.525549,17.010867,34.986774,6,173
+76,Norway Region 08,NOR-R08,Norway,European Region,High income,Beveridge,27.386876,15.81039,37.474976,6,174
+179,South Africa Region 03,ZAF-R03,South Africa,African Region,Upper middle income,Beveridge,27.322003,20.126056,40.34224,6,175
+26,France Region 06,FRA-R06,France,European Region,High income,Bismarck,27.30428,19.656716,32.478524,6,176
+37,Netherlands Region 01,NLD-R01,Netherlands,European Region,High income,Bismarck,26.901142,21.430746,32.721106,6,177
+185,Nigeria Region 01,NGA-R01,Nigeria,African Region,Lower middle income,Out-of-Pocket Led,25.730797,15.970485,40.980865,6,178
+117,United States Region 09,USA-R09,United States,Region of the Americas,High income,Private Insurance Led,25.485812,15.483868,36.431668,6,179
+67,Sweden Region 07,SWE-R07,Sweden,European Region,High income,Beveridge,25.430692,20.941197,34.6279,6,180
+186,Nigeria Region 02,NGA-R02,Nigeria,African Region,Lower middle income,Out-of-Pocket Led,25.039658,14.373249,33.082284,6,181
+196,Egypt Region 04,EGY-R04,Egypt,Eastern Mediterranean Region,Lower middle income,Out-of-Pocket Led,24.977004,21.503428,31.748693,6,182
+77,Denmark Region 01,DNK-R01,Denmark,European Region,High income,Beveridge,24.972613,20.157233,36.896766,6,183
+45,Austria Region 01,AUT-R01,Austria,European Region,High income,Bismarck,24.92109,15.42094,29.48042,6,184
+98,Spain Region 06,ESP-R06,Spain,European Region,High income,Beveridge,24.913661,14.998473,33.816368,6,185
+103,Italy Region 03,ITA-R03,Italy,European Region,High income,Beveridge,24.775797,17.646044,30.891705,6,186
+114,United States Region 06,USA-R06,United States,Region of the Americas,High income,Private Insurance Led,24.712131,14.115631,35.181758,6,187
+139,New Zealand Region 03,NZL-R03,New Zealand,Western Pacific Region,High income,Beveridge,23.373379,16.182745,32.740047,6,188
+129,Australia Region 01,AUS-R01,Australia,Western Pacific Region,High income,National Health Insurance,23.107422,16.680321,31.725508,6,189
+60,Switzerland Region 08,CHE-R08,Switzerland,European Region,High income,Bismarck,22.947231,13.78455,32.403185,6,190
+202,Uganda Region 02,UGA-R02,Uganda,African Region,Low income,Out-of-Pocket Led,22.895205,12.731343,29.093706,6,191
+111,United States Region 03,USA-R03,United States,Region of the Americas,High income,Private Insurance Led,22.387022,12.695155,26.881108,6,192
+171,Türkiye Region 03,TUR-R03,Türkiye,European Region,Upper middle income,Bismarck,22.330758,12.815163,29.300622,6,193
+17,Ireland Region 05,IRL-R05,Ireland,European Region,High income,Beveridge,22.124241,14.497617,26.339863,6,194
+87,Finland Region 03,FIN-R03,Finland,European Region,High income,Beveridge,21.974545,9.479533,35.720138,6,195
+126,Canada Region 06,CAN-R06,Canada,Region of the Americas,High income,National Health Insurance,21.689501,17.656412,29.153127,6,196
+88,Finland Region 04,FIN-R04,Finland,European Region,High income,Beveridge,21.343074,6.230448,31.034609,6,197
+178,South Africa Region 02,ZAF-R02,South Africa,African Region,Upper middle income,Beveridge,20.95801,12.516128,26.571587,6,198
+72,Norway Region 04,NOR-R04,Norway,European Region,High income,Beveridge,20.90298,10.309507,31.599014,6,199
+46,Austria Region 02,AUT-R02,Austria,European Region,High income,Bismarck,20.760194,13.000699,28.063154,6,200
+66,Sweden Region 06,SWE-R06,Sweden,European Region,High income,Beveridge,20.381146,13.873171,26.765904,6,201
+132,Australia Region 04,AUS-R04,Australia,Western Pacific Region,High income,National Health Insurance,20.319323,14.690879,25.273218,6,202
+80,Denmark Region 04,DNK-R04,Denmark,European Region,High income,Beveridge,19.819992,11.239938,40.672567,6,203
+177,South Africa Region 01,ZAF-R01,South Africa,African Region,Upper middle income,Beveridge,19.378529,11.24452,28.023835,6,204
+166,Mexico Region 02,MEX-R02,Mexico,Region of the Americas,Upper middle income,Bismarck,17.735949,11.488043,25.016643,6,205
+39,Netherlands Region 03,NLD-R03,Netherlands,European Region,High income,Bismarck,16.71785,4.207586,24.756913,6,206
+130,Australia Region 02,AUS-R02,Australia,Western Pacific Region,High income,National Health Insurance,16.376987,7.192765,23.363386,6,207
+209,Rwanda Region 01,RWA-R01,Rwanda,African Region,Low income,National Health Insurance,16.162885,7.480725,24.872593,6,208
+207,Malawi Region 03,MWI-R03,Malawi,African Region,Low income,Beveridge,15.911156,0.0,37.351999,6,209
+56,Switzerland Region 04,CHE-R04,Switzerland,European Region,High income,Bismarck,15.64608,6.434219,23.259585,6,210
+169,Türkiye Region 01,TUR-R01,Türkiye,European Region,Upper middle income,Bismarck,14.296876,9.266312,19.858405,6,211
+195,Egypt Region 03,EGY-R03,Egypt,Eastern Mediterranean Region,Lower middle income,Out-of-Pocket Led,9.369941,1.788988,17.741424,6,212

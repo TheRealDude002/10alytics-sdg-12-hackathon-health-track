@@ -1,0 +1,43 @@
+view,outcome,n_observations,r_squared,adj_r_squared,notes
+full sample,readmission_30d_pct,5088,0.062535,0.060318,full formula as specified
+full sample,avg_length_of_stay_days,5088,0.515379,0.514233,full formula as specified
+full sample,ed_4hr_pct,5088,0.53423,0.533129,full formula as specified
+income_group=High income,readmission_30d_pct,3840,0.038928,0.036922,C(income_group) dropped (single category in segment)
+income_group=High income,avg_length_of_stay_days,3840,0.495342,0.494288,C(income_group) dropped (single category in segment)
+income_group=High income,ed_4hr_pct,3840,0.361884,0.360551,C(income_group) dropped (single category in segment)
+income_group=Low income,readmission_30d_pct,384,0.112179,0.09565,C(income_group) dropped (single category in segment)
+income_group=Low income,avg_length_of_stay_days,384,0.151491,0.135695,C(income_group) dropped (single category in segment)
+income_group=Low income,ed_4hr_pct,384,0.49984,0.490529,C(income_group) dropped (single category in segment)
+income_group=Lower middle income,readmission_30d_pct,384,0.163887,0.15058,C(income_group) dropped (single category in segment)
+income_group=Lower middle income,avg_length_of_stay_days,384,0.799537,0.796347,C(income_group) dropped (single category in segment)
+income_group=Lower middle income,ed_4hr_pct,384,0.57946,0.572767,C(income_group) dropped (single category in segment)
+income_group=Upper middle income,readmission_30d_pct,480,0.533316,0.526395,C(income_group) dropped (single category in segment)
+income_group=Upper middle income,avg_length_of_stay_days,480,0.965658,0.965148,C(income_group) dropped (single category in segment)
+income_group=Upper middle income,ed_4hr_pct,480,0.55635,0.54977,C(income_group) dropped (single category in segment)
+healthcare_model=Beveridge,readmission_30d_pct,2112,0.110673,0.107714,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Beveridge,avg_length_of_stay_days,2112,0.727114,0.726207,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Beveridge,ed_4hr_pct,2112,0.598569,0.597233,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Bismarck,readmission_30d_pct,1344,0.050407,0.046145,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Bismarck,avg_length_of_stay_days,1344,0.519642,0.517487,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Bismarck,ed_4hr_pct,1344,0.40411,0.401436,C(healthcare_model) dropped (single category in segment)
+healthcare_model=National Health Insurance,readmission_30d_pct,864,0.198687,0.191189,C(healthcare_model) dropped (single category in segment)
+healthcare_model=National Health Insurance,avg_length_of_stay_days,864,0.940382,0.939824,C(healthcare_model) dropped (single category in segment)
+healthcare_model=National Health Insurance,ed_4hr_pct,864,0.5607,0.556589,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Out-of-Pocket Led,readmission_30d_pct,480,0.146662,0.135838,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Out-of-Pocket Led,avg_length_of_stay_days,480,0.68696,0.682989,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Out-of-Pocket Led,ed_4hr_pct,480,0.554344,0.548691,C(healthcare_model) dropped (single category in segment)
+healthcare_model=Private Insurance Led,readmission_30d_pct,288,0.160739,0.145859,C(income_group) dropped (single category in segment); C(healthcare_model) dropped (single category in segment)
+healthcare_model=Private Insurance Led,avg_length_of_stay_days,288,0.273974,0.261101,C(income_group) dropped (single category in segment); C(healthcare_model) dropped (single category in segment)
+healthcare_model=Private Insurance Led,ed_4hr_pct,288,0.526699,0.518307,C(income_group) dropped (single category in segment); C(healthcare_model) dropped (single category in segment)
+phase=Pre-Pandemic,readmission_30d_pct,1060,0.064864,0.054146,full formula as specified
+phase=Pre-Pandemic,avg_length_of_stay_days,1060,0.534491,0.529156,full formula as specified
+phase=Pre-Pandemic,ed_4hr_pct,1060,0.579999,0.575186,full formula as specified
+phase=Acute Pandemic,readmission_30d_pct,1272,0.070893,0.062038,full formula as specified
+phase=Acute Pandemic,avg_length_of_stay_days,1272,0.530387,0.525911,full formula as specified
+phase=Acute Pandemic,ed_4hr_pct,1272,0.487441,0.482555,full formula as specified
+phase=Recovery,readmission_30d_pct,1060,0.061448,0.05069,full formula as specified
+phase=Recovery,avg_length_of_stay_days,1060,0.539841,0.534567,full formula as specified
+phase=Recovery,ed_4hr_pct,1060,0.551014,0.545868,full formula as specified
+phase=Post-Pandemic,readmission_30d_pct,1696,0.067371,0.060722,full formula as specified
+phase=Post-Pandemic,avg_length_of_stay_days,1696,0.531151,0.527808,full formula as specified
+phase=Post-Pandemic,ed_4hr_pct,1696,0.550478,0.547273,full formula as specified
