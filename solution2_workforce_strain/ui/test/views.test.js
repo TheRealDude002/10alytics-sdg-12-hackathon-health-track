@@ -21,6 +21,7 @@ test('render rankings, region detail and spending from official exports', async 
   );
   const server = await createServer({
     configFile: false,
+    optimizeDeps: { noDiscovery: true, include: [] },
     resolve: { preserveSymlinks: true },
     server: { middlewareMode: true, hmr: false, watch: null },
     appType: 'custom',
