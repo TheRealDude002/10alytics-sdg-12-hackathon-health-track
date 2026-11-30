@@ -1,0 +1,161 @@
+:root {color-scheme:light;--canvas:#f4f4f5;--surface:#fff;--raised:#f0f0f0;--ink:#171717;--muted:#686766;--border:#e8e8e8;--accent:#c94a11;--orange:#ff641f;--tint:#fff1e7;--low:#699b83;--mid:#cf8625;--high:#d94b28;--rim:#c6b7aa}
+body{background:var(--canvas);color:var(--ink);font-family:Inter,"Segoe UI",sans-serif}
+.rail aside{background:white;padding:23px 12px;gap:18px}.railOpen{grid-template-columns:195px minmax(0,1fr)}
+.brand b{background:#222;color:white;border-radius:50%}.railToggle{border:1px solid var(--border);font-size:15px}
+nav button[aria-current],nav button:hover{background:#f0efed;color:#202020}
+.rail .top{border:0;background:transparent;justify-content:flex-start;padding:18px 2.5% 0;height:auto;color:#555}
+.top .sim{background:#fff;margin-left:auto}.sim:before{background:#dd792f}
+.rail article{padding:20px 2.5% 32px;max-width:1650px}.rail header h1{font-size:clamp(30px,2.7vw,43px);font-weight:620;line-height:1.1}
+.rail header>.eyebrow{display:none}.rail header p{margin:7px 0 14px}
+.timeline{width:fit-content;margin:0 0 14px;padding:3px 5px;background:#eae9e8;border:0;border-radius:20px;gap:2px}
+.timeline strong{font-size:12px;padding:0 8px}.timeline button,.switcher button{border-radius:16px}
+.timeline button[aria-pressed=true],.switcher button[aria-pressed=true]{background:#fff;color:#222;box-shadow:0 1px 4px #22110018}
+.metricStrip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.metricStrip>div{position:relative;background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px 16px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:5px}
+.metricStrip small{grid-column:1/-1}.metricStrip strong{font-size:28px;font-weight:560;letter-spacing:-.055em}.metricStrip span{font-size:11px;color:var(--muted)}
+.command,.command.wideRank{display:grid;height:auto;min-height:0;grid-template-columns:minmax(0,1.45fr) minmax(285px,1fr);grid-template-rows:auto;gap:12px}
+.atlas,.annual,.historyGrid>section,.rankingList,.guide{background:white;border:1px solid var(--border);border-radius:13px;box-shadow:0 2px 7px #30201804}
+.atlas{position:relative;overflow:hidden;background:radial-gradient(ellipse at 62% 52%,#fff1e5,white 65%);min-height:350px}
+.atlas .atlasHead,.atlas .atlasFoot{background:transparent;padding:13px 17px}
+.atlasHead .eyebrow,.annual .eyebrow,.historyGrid .eyebrow{font-size:10px;letter-spacing:.08em;color:#80756e}
+.atlas .countryReadout{background:#ffffffeb;color:var(--ink);top:29%;left:17px;border:1px solid var(--border);border-left:3px solid var(--orange);border-radius:7px;box-shadow:0 4px 18px #5330100c}
+.atlas>svg{height:245px;flex:1 1 220px}.atlas .atlasFoot{margin-top:auto;background:#fff;border-top:1px solid var(--border)}
+.switcher{background:#eeedeb;border:0;border-radius:20px}.mapTools button{background:white;border:1px solid var(--border)}
+.annual{min-height:350px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(94px,.7fr);grid-template-rows:auto auto auto 1fr auto auto;gap:3px 10px;padding:17px}
+.annual>.eyebrow,.annual>h2,.annual>small{grid-column:1/-1}.annual h2{font-weight:560;font-size:24px}
+.annual .dial{grid-column:1;grid-row:4;min-height:125px;height:100%;max-height:173px;align-self:center}
+.command > .annual { align-self: start; min-height: 0; }
+.annual .factorGrid{grid-column:2;grid-row:4;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.factorGrid button{padding:3px 8px;border:1px solid var(--border);border-radius:6px;display:flex;justify-content:space-between;align-items:center;gap:4px}
+.factorGrid button[aria-pressed=true]{background:var(--tint);border-color:#f6c3aa;color:#8e380e}.factorGrid b{font-size:12px}
+.annual .ringKey{grid-column:1/-1;display:flex;gap:14px;justify-content:center;font-size:11px}
+.ringKey span:before{content:'';display:inline-block;width:13px;height:3px;background:var(--orange);vertical-align:middle;margin-right:5px}
+.ringKey span+span:before{background:#302924}.annual .rankline{grid-column:1/-1;font-size:12px}.factorHint{min-height:0}
+.historyGrid{margin:14px 0;grid-template-columns:1.02fr 1fr;gap:12px}.historyGrid>section{padding:15px 18px}
+.historyGrid h2{font-weight:570;margin:3px 0 7px}.trend{max-height:145px}.trend g[role=button]{cursor:pointer}
+.matrix th,.matrix td,.matrix td button{background:transparent;border:0}
+.matrix td button{position:relative;display:inline-grid;place-items:center;width:100%;padding:2px;height:20px}
+.matrix td button i{width:12px;height:12px;border-radius:50%;background:var(--dot)}
+.matrix td button[aria-pressed=true] i{outline:1px solid #92350c;outline-offset:2px}
+[data-tip]:is(:hover,:focus-visible):after{content:attr(data-tip);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 8px;border-radius:5px;background:#272320;color:white;z-index:3;font-size:12px}
+.matrixKey{display:flex;gap:5px;align-items:center;justify-content:end;margin-top:5px}.matrixKey i{width:66px;height:7px;border-radius:10px;background:linear-gradient(90deg,#fff1e7,#ff641f)}
+.workspace>.rankingList{height:auto;max-height:none;padding:18px;display:grid;grid-template-columns:minmax(200px,1fr) auto auto;align-items:center;gap:7px 18px}
+.rankingList h2,.rankingList p,.rankingList .activeFilters,.rankingList .rankScroll,.rankingList .pager{grid-column:1/-1}
+.rankingList .rankScroll{max-height:290px;min-height:120px}.rankingList:has(.expandRank[aria-expanded=true]) .rankScroll{max-height:60vh}
+.rankingList th,.rankingList td{padding:8px;font-size:13px}.rankingList .link{font-weight:550}
+tr.active,h2 em,.link:hover{background:var(--tint);color:#86360c}tr.active td:first-child{box-shadow:inset 3px 0 var(--orange)}
+button,input,select{background:#fff;color:var(--ink);border-color:#dedddc}.record{background:#f8f7f6}.legend span{color:var(--ink)}
+@media(max-width:1050px){.command .atlas{grid-column:auto;height:auto;grid-row:auto}.workspace.viewing .command,.workspace.viewing .historyGrid,.workspace.viewing .rankingList,.workspace.viewing .metricStrip{display:none}}
+@media(max-width:800px){.rail aside{padding:10px;gap:6px}.rail article{padding:14px 10px}.command,.command.wideRank,.historyGrid{grid-template-columns:1fr}.metricStrip{gap:5px}.metricStrip>div{padding:9px;display:flex;align-items:start;flex-direction:column}.metricStrip strong{font-size:22px}.metricStrip small{font-size:11px}.timeline{width:100%;justify-content:center}.timeline strong{display:none}.workspace>.rankingList{display:flex;align-items:stretch}.annual{min-height:320px}.atlas .countryReadout{top:22%}.viewing .grid .profile{display:block}}
+
+/* The compact rail leaves the canvas free for the atlas. */
+.rail { grid-template-columns: 100px minmax(0, 1fr); }
+.rail > main { grid-column: 2; min-width: 0; }
+.rail aside {
+  position: fixed;
+  z-index: 10;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  width: 68px;
+  height: auto;
+  padding: 12px 7px;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #e9e4df;
+  border-radius: 999px;
+  background: #ffffffdf;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 30px #31221b18;
+}
+.rail aside .brand { order: 0; justify-content: center; font-size: 0; }
+.rail aside .brand b { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; font-size: 18px; background: var(--orange); }
+.rail aside .railLabel, .rail aside > small { display: none; }
+.rail aside nav { order: 1; display: grid; gap: 8px; }
+.rail aside nav button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 12px;
+  color: #625e59;
+  transition: background .18s ease, color .18s ease, transform .18s ease;
+}
+.rail aside nav button:hover { background: #fff0e6; color: #a33d0d; transform: translateY(-1px); }
+.rail aside nav button[aria-current] { background: #fff0e6; color: var(--accent); }
+.rail aside nav button:is(:hover, :focus-visible)::after {
+  content: attr(aria-label);
+  position: absolute;
+  left: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #28221e;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  pointer-events: none;
+  box-shadow: 0 5px 15px #0002;
+}
+.rail .navIcon { display: block; width: 22px; height: 22px; }
+.rail .top { padding-left: 0; }
+.rail article { padding-left: 0; }
+
+.command .atlas {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  overflow: visible;
+  min-height: 480px;
+}
+.atlas .atlasHead, .atlas .atlasFoot { padding-left: 0; padding-right: 0; }
+.atlas .atlasFoot { background: transparent; border: 0; }
+.atlas > svg.globeMap { height: clamp(360px, 34vw, 480px); flex: 0 0 auto; cursor: grab; touch-action: none; overflow: hidden; }
+.atlas > svg.globeMap:active { cursor: grabbing; }
+.atlas > svg.flatMap { height: auto; min-height: 220px; flex: 1 1 auto; }
+.atlas .countryReadout {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 9px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.atlas .countryReadout strong { font-size: 18px; }
+.atlas .mapTools { position: static; display: flex; align-self: flex-end; gap: 6px; }
+.atlas .mapTools button { width: 32px; height: 32px; border-radius: 9px; box-shadow: 0 3px 10px #45261212; }
+@media (max-width: 1050px) {
+  .command .atlas { height: auto; }
+}
+@media (max-width: 800px) {
+  .rail { display: block; }
+  .rail aside {
+    top: auto;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    padding: 7px 10px;
+    border-radius: 18px;
+  }
+  .rail aside .brand { display: none; }
+  .rail aside nav { display: flex; gap: 8px; }
+  .rail aside .navIcon { display: block; }
+  .rail aside nav button:is(:hover, :focus-visible)::after { left: 50%; top: auto; bottom: calc(100% + 8px); transform: translateX(-50%); }
+  .rail .top { padding: 12px; }
+  .rail article { padding: 14px 12px 90px; }
+  .command .atlas { min-height: 0; }
+  .atlas > svg.globeMap { height: min(92vw, 420px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail aside nav button { transition: none; }
+}

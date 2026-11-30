@@ -25,15 +25,20 @@ const numeric = {
   regions: ['region_rank_1_is_worst', meanScore],
   annual: [
     'year',
+    'fragility_rank_within_year_1_is_worst',
     score,
     ...factors.flatMap(([, field]) => [field, zField(field)]),
   ],
   frontier: [
     'year',
     'health_spend_per_capita_usd_annual_avg',
+    'spend_income_median',
+    'readm_income_median',
+    'exmort_income_median',
+    'ed4hr_income_median',
     ...Object.keys(outcomes).map((key) => key + '_annual_avg'),
   ],
-  models: ['r_squared', 'n_observations'],
+  models: ['r_squared', 'adj_r_squared', 'n_observations'],
 };
 const required = {
   regions: [
@@ -44,11 +49,16 @@ const required = {
     'income_group',
     'healthcare_model',
   ],
-  annual: ['system_id', 'decile_flag_top_worst', 'decile_flag_bottom_best'],
+  annual: ['system_id', 'country_name', 'system_name', 'income_group', 'decile_flag_top_worst', 'decile_flag_bottom_best'],
   frontier: [
     'system_id',
     'system_name',
+    'country_name',
+    'income_group',
     'any_axis_disagrees',
+    'classification_disagrees_readmission',
+    'classification_disagrees_excess_mortality',
+    'classification_disagrees_ed_4hr',
     ...Object.keys(outcomes).flatMap((key) =>
       ['global', 'income'].map(
         (peer) => 'quadrant_' + key + '_annual_avg_' + peer + '_median',

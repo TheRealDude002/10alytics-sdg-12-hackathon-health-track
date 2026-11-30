@@ -1,0 +1,88 @@
+.labPage h2 { font-size: 18px; }
+.labPage p { margin: 6px 0 10px; }
+.labPage .analysisControls { align-items: center; }
+.labPage .analysisControls > label { align-self: end; }
+.labPage .check { margin: 8px 0; }
+.labPage .analysisGrid { align-items: start; }
+.labPage .labHistogram { max-height: 300px; }
+.labPage .labHistogram text, .labScatter text { font-size: 12px; }
+.labPage .labScatter { max-height: 440px; }
+.labScatter circle { cursor: pointer; }
+.labPage .labScatter .labReference { stroke: #746359; stroke-width: 1.4; }
+.labPage .labHistogram .labReference { stroke: var(--ink); }
+.labSelection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px 22px;
+  margin: 8px 0;
+}
+.labSelection .chosen { color: var(--accent); }
+.labBullet {
+  position: relative;
+  height: 15px;
+  margin: 7px 0;
+  background: #f1efed;
+  border-radius: 3px;
+}
+.labBullet i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--orange);
+}
+.labBullet b {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--ink);
+  transform: translateX(-50%);
+}
+.labAxis {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.labBarRow {
+  display: grid;
+  grid-template-columns: minmax(88px, 24%) minmax(0, 1fr) minmax(62px, auto);
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 13px;
+}
+.labBarRow strong { text-align: right; }
+.labBarRow .analysisFactorTrack { height: 20px; }
+.labBarRow .analysisFactorTrack i { top: 4px; height: 12px; }
+.labBarRow meter { width: 100%; }
+.labDefinitions { margin: 10px 0; }
+.labDefinitions div {
+  display: grid;
+  grid-template-columns: minmax(105px, 23%) 1fr;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--border);
+}
+.labDefinitions dt { font-weight: 600; }
+.labDefinitions dd { margin: 0; color: var(--muted); }
+.labReport p { max-width: 78ch; }
+.regionalFindings { margin-top: 20px; scroll-margin-top: 16px; }
+.regionalFindings > .analysisGrid { align-items: stretch; }
+.regionalFindings .regionalMethodology > summary {
+  color: var(--ink);
+  font-weight: 650;
+}
+.regionalMethodology .analysisPanel { padding: 5px 0; border: 0; }
+.regionalMethodology .analysisGrid { column-gap: 22px; }
+
+/* Keep the bottom rail within narrow screens. */
+@media (max-width: 450px) {
+  .rail aside nav { gap: 2px; }
+  .rail aside nav button { width: clamp(32px, 12vw, 44px); }
+  .rail aside nav button:first-child::after { left: 0; transform: none; }
+  .rail aside nav button:last-child::after { left: auto; right: 0; transform: none; }
+}

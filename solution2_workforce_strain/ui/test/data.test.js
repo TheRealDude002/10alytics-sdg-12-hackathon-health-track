@@ -38,6 +38,9 @@ test('actual outputs connect by year and region', () => {
   assert.equal(sorted[0].system_name, 'China Region 04');
   assert.equal(sorted[0][meanScore], 91.150855);
   assert.equal(sorted.at(-1).region_rank_1_is_worst, 212);
+  assert.equal(sorted.at(-1).system_name, 'Egypt Region 03');
+  assert.equal(sorted.at(-1)[meanScore], 9.369941);
+  assert.deepEqual(models.filter(row => row.view === 'full sample').map(row => (row.r_squared * 100).toFixed(1)), ['6.3', '51.5', '53.4']);
   const row = annual.find(
     (item) => item.system_id === sorted[0].system_id && item.year === 2023,
   );

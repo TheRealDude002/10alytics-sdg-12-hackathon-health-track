@@ -8,6 +8,10 @@ export default function Details({ region, annual }) {
   if (!years.length)
     return <p>Annual results are unavailable for this region.</p>;
   const latest = years.at(-1);
+  const factorLimit = Math.max(
+    1,
+    ...factors.map(([, field]) => Math.abs(latest[zField(field)])),
+  );
   const points = years.map((row, i) => [
     28 + (344 * i) / Math.max(1, years.length - 1),
     112 - row[score],
@@ -35,17 +39,17 @@ export default function Details({ region, annual }) {
         ))}
         <polygon
           points={[[28, 112], ...points, [points.at(-1)[0], 112]].join(' ')}
-          fill="#e4edff"
+          fill="#ffe3ce"
         />
         <polyline
           points={points.join(' ')}
           fill="none"
-          stroke="#245bd6"
+          stroke="#c94a11"
           strokeWidth="3"
         />
         {points.map(([x, y], i) => (
           <g key={years[i].year}>
-            <circle cx={x} cy={y} r="4" fill="#245bd6" />
+            <circle cx={x} cy={y} r="4" fill="#c94a11" />
             <text x={x} y="134" textAnchor="middle">
               {years[i].year}
             </text>
@@ -79,13 +83,22 @@ export default function Details({ region, annual }) {
       </details>
       <h3>{latest.year} score factors</h3>
       <p>
-        Standard deviations from the income-group average. Positive values
-        indicate higher strain.
+        Zero is the average for regions in the same income group that year.
+        Positive values indicate higher strain.
       </p>
       {factors.map(([label, field]) => (
         <div className="factor" key={field}>
           <span>{label}</span>
-          <strong>{latest[zField(field)].toFixed(2)}</strong>
+          <span className="axis" aria-hidden="true">
+            <i
+              style={{
+                width:
+                  (Math.abs(latest[zField(field)]) / factorLimit) * 50 + '%',
+                [latest[zField(field)] < 0 ? 'right' : 'left']: '50%',
+              }}
+            />
+          </span>
+          <strong>{latest[zField(field)]}</strong>
         </div>
       ))}
       <small>

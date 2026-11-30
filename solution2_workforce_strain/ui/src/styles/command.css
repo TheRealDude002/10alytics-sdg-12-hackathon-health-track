@@ -1,0 +1,367 @@
+.rail {
+  grid-template-columns: 68px minmax(0, 1fr);
+}
+.railOpen {
+  grid-template-columns: 195px minmax(0, 1fr);
+}
+.rail aside {
+  padding: 15px 9px;
+  gap: 16px;
+  align-items: stretch;
+}
+.railToggle {
+  order: 2;
+  background: transparent;
+  color: var(--muted);
+}
+.rail:not(.railOpen) aside .brand {
+  font-size: 0;
+  justify-content: center;
+}
+.rail:not(.railOpen) aside .brand b {
+  font-size: 22px;
+}
+.rail:not(.railOpen) .railLabel,
+.rail:not(.railOpen) aside > small {
+  display: none;
+}
+.rail:not(.railOpen) nav button {
+  justify-content: center;
+}
+.rail .navIcon {
+  font-size: 21px;
+  width: 22px;
+}
+.rail aside nav {
+  order: 1;
+}
+.rail article {
+  max-width: 1900px;
+  padding: 15px clamp(14px, 1.35vw, 26px) 30px;
+}
+.rail header h1 {
+  font-size: clamp(27px, 2.4vw, 42px);
+  letter-spacing: -0.045em;
+}
+.rail .top {
+  height: 40px;
+  padding: 0 22px;
+}
+.command {
+  grid-template-columns: minmax(220px, 20fr) minmax(0, 54fr) minmax(235px, 26fr);
+  gap: 12px;
+  align-items: stretch;
+  height: clamp(448px, 58vh, 540px);
+}
+.command.wideRank {
+  grid-template-columns: minmax(320px, 32fr) minmax(0, 42fr) minmax(235px, 26fr);
+}
+.rankingList {
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  padding: 14px 12px;
+}
+.rankingList h2,
+.historyGrid h2 {
+  font-size: 18px;
+}
+.rankingList p,
+.rankingList label,
+.rankingList summary {
+  font-size: 12px;
+}
+.rankingList p {
+  margin-bottom: 8px;
+}
+.rankingList details {
+  margin: 6px 0;
+}
+.expandRank {
+  align-self: flex-end;
+  font-size: 11px;
+  padding: 3px 7px;
+}
+.rankScroll {
+  min-height: 100px;
+  overflow: auto;
+  flex: 1;
+  scrollbar-width: thin;
+}
+.rankingList th,
+.rankingList td {
+  padding: 5px 3px;
+  font-size: 12px;
+}
+.rankingList td:first-child {
+  padding-left: 5px;
+}
+.rankingList .link {
+  line-height: 1.2;
+}
+.rankingList th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.rankingList table {
+  margin: 4px 0;
+}
+.rankingList .pager {
+  gap: 5px;
+}
+.rankingList .pager button {
+  padding: 4px 7px;
+  font-size: 12px;
+}
+.atlas {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  background: radial-gradient(
+    ellipse at 53% 40%,
+    #25404c,
+    #101e29 53%,
+    #0c151d 85%
+  );
+}
+.atlas .atlasHead,
+.atlas .atlasFoot {
+  flex: 0 0 auto;
+  padding: 10px 13px;
+}
+.atlas .atlasHead h2 {
+  font-size: 19px;
+}
+.atlas > svg {
+  height: 0;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+.atlas .countryReadout {
+  position: absolute;
+  top: 18%;
+  left: 13px;
+  z-index: 1;
+  display: grid;
+  margin: 0;
+  gap: 0;
+  background: #101b25df;
+  border-left: 2px solid var(--accent);
+  padding: 7px 10px;
+}
+.atlas .countryReadout strong {
+  font-size: 23px;
+}
+.atlas .atlasFoot {
+  flex-wrap: wrap;
+  align-items: center;
+  background: #101b25;
+}
+.atlas .atlasFoot small,
+.atlas .key {
+  font-size: 11px;
+}
+.annual {
+  display: flex;
+  padding: 15px;
+  justify-content: space-between;
+  gap: 3px;
+}
+.annual .dial {
+  height: clamp(145px, 23vh, 210px);
+  max-height: none;
+  margin: 0;
+}
+.annual h2 {
+  font-size: clamp(20px, 1.7vw, 29px);
+  line-height: 1.15;
+}
+.annual .scoreArc {
+  transition: stroke-dasharray 0.3s ease;
+}
+.factorGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.factorGrid button {
+  padding: 4px 8px;
+  text-align: left;
+  background: transparent;
+}
+.factorGrid button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: #193133;
+}
+.factorGrid small,
+.factorHint {
+  font-size: 12px;
+}
+.factorHint {
+  min-height: 3em;
+}
+.historyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 12px;
+}
+.historyGrid > section {
+  background: var(--surface);
+  padding: 14px 18px;
+  border-top: 2px solid var(--border);
+  min-width: 0;
+}
+.histBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 108px;
+}
+.histBars button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  flex: 1;
+  height: 100%;
+  padding: 3px;
+  border: 0;
+  background: transparent;
+}
+.histBars i {
+  background: #477783;
+  width: 68%;
+  min-height: 1px;
+  border-radius: 3px 3px 0 0;
+}
+.histBars button[aria-pressed='true'] i {
+  background: var(--accent);
+}
+.histBars strong,
+.histBars small {
+  font-size: 12px;
+}
+.matrix th,
+.matrix td {
+  border: 0;
+  padding: 2px;
+  font-size: 11px;
+}
+.matrix td button {
+  color: white;
+  width: 100%;
+  font-size: 11px;
+  padding: 3px;
+  border: 1px solid transparent;
+}
+.matrix td button[aria-pressed='true'] {
+  border-color: white;
+}
+.workspace > .grid {
+  display: block;
+}
+.fullProfile summary {
+  padding: 7px;
+}
+@media (max-width: 1050px) {
+  .command,
+  .command.wideRank {
+    height: auto;
+    grid-template-columns: minmax(0, 1.3fr) minmax(220px, 1fr);
+  }
+  .command .atlas {
+    grid-column: 1/-1;
+    height: 390px;
+    grid-row: 1;
+  }
+  .rankingList,
+  .annual {
+    max-height: 470px;
+  }
+  .viewing .historyGrid {
+    display: none;
+  }
+  .rail:not(.railOpen) .railLabel {
+    display: inline;
+  }
+}
+@media (max-width: 800px) {
+  .rail aside {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .rail .railToggle {
+    display: none;
+  }
+  .rail:not(.railOpen) .railLabel {
+    display: inline;
+  }
+  .rail .navIcon {
+    display: none;
+  }
+  .historyGrid {
+    grid-template-columns: 1fr;
+  }
+  .command,
+  .command.wideRank {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .command .atlas {
+    height: 370px;
+    flex: none;
+    order: -1;
+  }
+  .workspace.viewing .command {
+    display: none;
+  }
+  .rankScroll {
+    max-height: 220px;
+  }
+  .annual .dial {
+    height: 170px;
+  }
+  .annual {
+    display: flex;
+  }
+  .matrix td button {
+    padding: 2px;
+  }
+  .rail article {
+    padding: 12px;
+  }
+  .atlas .countryReadout {
+    top: 17%;
+    font-size: 12px;
+  }
+  .rail aside nav {
+    flex: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .annual .scoreArc {
+    transition: none;
+  }
+}
+
+@media (min-width: 1051px) {
+  .command {
+    height: auto;
+    min-height: 460px;
+    grid-template-rows: minmax(460px, auto);
+  }
+  .rankingList {
+    height: clamp(460px, 58vh, 540px);
+  }
+  .annual {
+    min-height: 0;
+  }
+}
+@media(min-width:1051px){.command{height:clamp(470px,58vh,540px);grid-template-rows:minmax(0,1fr)}.rankingList{height:100%}.command>.annual{overflow:auto}.annual .dial{flex:0 1 170px;min-height:100px}.atlas>svg{min-height:0;flex:1 1 0}}

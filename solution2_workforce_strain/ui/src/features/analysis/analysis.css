@@ -1,0 +1,135 @@
+.analysisPage {
+  display: grid;
+  gap: 12px;
+}
+
+.analysisPage header p { margin-bottom: 0; }
+
+.analysisControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px 12px;
+}
+
+.analysisControls :is(input, select, button) {
+  min-height: 34px;
+  padding: 5px 8px;
+  font-size: 13px;
+}
+
+.analysisSlot { position: relative; }
+.analysisSlot:has(.analysisRemove) label { padding-right: 30px; }
+.analysisPicker {
+  position: relative;
+  display: grid;
+  width: clamp(145px, 14vw, 204px);
+  gap: 4px;
+}
+
+.analysisPicker small { color: var(--muted); }
+.analysisControls .analysisRemove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-height: 22px;
+  padding: 0 7px;
+}
+
+.analysisGrid, .analysisMetrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.analysisProfileGrid { grid-template-columns: minmax(250px, 2fr) minmax(0, 3fr); }
+.analysisProfileGrid:last-of-type { align-items: start; }
+.analysisMetrics { grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); }
+
+.analysisPage .analysisPanel, .analysisPage .analysisMetric {
+  padding: 12px 15px;
+  margin: 0;
+}
+
+.analysisPanel h2 { margin-bottom: 5px; font-size: 17px; }
+.analysisPanel > small { margin-top: 4px; }
+.analysisMetric { display: grid; gap: 2px; }
+.analysisMetric strong { font-size: 13px; }
+.analysisMetric b {
+  width: fit-content;
+  padding-left: 9px;
+  border-left: 3px solid var(--series-color);
+  font-size: 24px;
+  line-height: 1.2;
+}
+.analysisMetric small { font-weight: 500; }
+.analysisMetric b small { display: inline; font-size: 12px; }
+
+.analysisPage .analysisRadar { height: 172px; }
+.analysisPage .analysisHistory { height: clamp(126px, 16vw, 172px); }
+.analysisPage .analysisHistory circle { cursor: pointer; }
+.analysisPage .dial { height: 140px; }
+.analysisPage .dial .readout { font-size: 31px; fill: var(--ink); }
+
+.analysisLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 5px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+.analysisLegend li { display: flex; align-items: center; gap: 5px; }
+.analysisLegend svg { width: 23px; }
+
+.analysisTable { overflow: auto; }
+.analysisTable table { margin-top: 6px; font-size: 13px; }
+.analysisTable :is(th, td) { padding: 5px 8px; }
+.analysisTable :is(td, th) small { white-space: nowrap; }
+.analysisTable tbody th { background: transparent; }
+.analysisTable .analysisSelected { background: var(--tint); }
+
+.analysisFactor, .analysisFactorScale {
+  display: grid;
+  grid-template-columns: minmax(82px, 25%) minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.analysisFactorScale {
+  display: flex;
+  justify-content: space-between;
+  margin-left: calc(25% + 10px);
+  padding-bottom: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.analysisFactorTrack { position: relative; height: 20px; background: #f5f4f3; }
+.analysisFactorTrack::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 50%;
+  border-left: 1px solid #777;
+}
+.analysisFactorTrack i { position: absolute; top: 4px; height: 12px; border-radius: 2px; }
+.analysisFactorTrack .positive { left: 50%; background: var(--orange); }
+.analysisFactorTrack .negative { right: 50%; background: #53637b; }
+
+.analysisSrOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 800px) {
+  .analysisGrid { grid-template-columns: 1fr; }
+  .analysisFactorScale { margin-left: calc(max(82px, 25%) + 10px); }
+}

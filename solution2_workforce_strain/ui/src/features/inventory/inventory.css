@@ -1,0 +1,115 @@
+.atlasLanding { gap: 20px; }
+.atlasIntro { display: flex; align-items: center; gap: 14px; }
+.atlasIntro img, .atlasNavLogo { flex: none; }
+.atlasSolutions .analysisPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: clamp(15px, 2.2vw, 28px);
+}
+.atlasSolutions h2 { margin: 6px 0; font-size: clamp(19px, 2.3vw, 26px); }
+.atlasFinding {
+  display: grid;
+  gap: 2px;
+  padding-left: 10px;
+  border-left: 3px solid var(--orange);
+}
+.atlasFinding strong { color: var(--ink); font-size: 22px; }
+.atlasEntry {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--tint);
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+.atlasEntry:hover { text-decoration: underline; }
+.atlasPurpose { max-width: 77ch; }
+.atlasPurpose h2 { font-size: 18px; }
+.inventoryTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--border);
+}
+.inventoryTabs a {
+  padding: 7px 11px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.inventoryTabs a[aria-current] {
+  border-bottom-color: var(--orange);
+  color: var(--accent);
+  background: var(--tint);
+}
+.inventoryFilters label { min-width: min(100%, 190px); }
+.inventoryMetrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 10px;
+  margin: 0;
+}
+.inventoryMetrics > div {
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface);
+  padding: 10px 14px;
+}
+.inventoryMetrics dt { font-size: 13px; }
+.inventoryMetrics dd { margin: 1px 0; font-size: 23px; font-weight: 650; }
+.inventoryGrid { align-items: start; }
+.inventorySwitch, .inventoryLegend { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.inventorySwitch button { padding: 4px 9px; font-size: 12px; }
+.inventorySwitch button[aria-pressed='true'] { background: var(--tint); color: var(--accent); }
+.inventoryRanking, .inventoryList { list-style: none; padding: 0; margin: 5px 0 10px; }
+.inventoryRanking li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding: 5px 0; font-size: 13px; }
+.inventoryRanking li > div { grid-column: 1 / -1; height: 11px; border-radius: 3px; background: #f1efed; }
+.inventoryRanking i { display: block; height: 100%; background: var(--orange); border-radius: inherit; }
+.inventoryList li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 12px;
+  border-bottom: 1px solid var(--border);
+  padding: 7px 0;
+  font-size: 13px;
+}
+.inventoryList span { font-size: 12px; color: var(--muted); }
+.inventoryPlanning { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.inventoryDemand, .inventoryNetwork { display: block; width: 100%; height: auto; }
+.inventoryDemand text, .inventoryNetwork text { font-size: 13px; }
+.inventoryNetwork text { paint-order: stroke; stroke: white; stroke-width: 4; stroke-linejoin: round; }
+.inventoryRoute { cursor: pointer; }
+.inventoryRoute:hover text, .inventoryRoute[aria-pressed='true'] text { fill: var(--accent); font-weight: 700; }
+.inventoryLegend { color: var(--muted); font-size: 12px; }
+.inventoryDate { grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: 10px; }
+.inventoryDate input { width: 100%; accent-color: var(--accent); padding: 4px 0; }
+.inventoryMethods summary { color: var(--ink); font-weight: 650; }
+.inventoryMethods p { margin: 8px 0; }
+
+@media (max-width: 800px) {
+  .inventoryPlanning { grid-template-columns: 1fr; }
+  .inventoryDemand text { font-size: 20px; }
+  .inventoryNetwork text { font-size: 17px; }
+  .rail aside nav { gap: 4px; }
+  .rail aside nav button { width: clamp(32px, calc((100vw - 56px) / 8), 44px); }
+  .atlasNavLogo { width: 27px; height: 27px; }
+  .rail aside nav button:is(:hover, :focus-visible)::after {
+    max-width: 135px;
+    white-space: normal;
+  }
+  .rail aside nav button:is(:nth-child(-n+2)):is(:hover, :focus-visible)::after { left: 0; transform: none; }
+  .rail aside nav button:is(:nth-last-child(-n+2)):is(:hover, :focus-visible)::after { left: auto; right: 0; transform: none; }
+}
+@media (max-height: 510px) and (min-width: 801px) {
+  .rail aside nav { gap: 3px; }
+  .rail aside nav button { height: 37px; }
+}

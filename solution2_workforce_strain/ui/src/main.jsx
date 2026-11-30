@@ -1,103 +1,114 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { loadDashboard, outcomes } from './data.js';
+import { loadDashboard } from './data.js';
 import Rankings from './Rankings.jsx';
 import Spending from './Spending.jsx';
+import ComparativeExplorer from './features/analysis/ComparativeExplorer.jsx';
+import RegionalDeepDive from './features/analysis/RegionalDeepDive.jsx';
+import FragilityAnatomy from './features/analysis/FragilityAnatomy.jsx';
+import BenchmarkIntelligence from './features/analysis/BenchmarkIntelligence.jsx';
+import Inventory from './features/inventory/Inventory.jsx';
+import Landing from './Landing.jsx';
+import WorkspaceNavigation, { views, WorkspaceIcon } from './WorkspaceNavigation.jsx';
 import './style.css';
-const views = ['Region rankings', 'Spending comparison', 'Reading guide'];
-function Guide({ models }) {
-  return (
-    <>
-      <header>
-        <div className="eyebrow">METHODOLOGY</div>
-        <h1>Reading guide</h1>
-      </header>
-      <section className="panel guide">
-        <h2>How to read the scores</h2>
-        <p>
-          Rank 1 has the highest mean strain across the years shown. Annual
-          scores lie on a common 0–100 scale. Higher scores indicate greater
-          combined pressure from burnout, vacancies, readmissions and length of
-          stay.
-        </p>
-        <h3>Why the benchmark matters</h3>
-        <p>
-          The same region can have different spending and outcome
-          classifications when compared worldwide or within its income group.
-          Switch benchmarks in Spending comparison to explore the difference.
-        </p>
-        <h3>How well the models fit</h3>
-        <p>
-          The full-sample models explain much less variation in readmissions
-          than in hospital stays or emergency care. These percentages describe
-          model fit.
-        </p>
-        {models
-          .filter((r) => r.view === 'full sample')
-          .map((r) => (
-            <div className="factor" key={r.outcome}>
-              <span>
-                {outcomes[r.outcome] ||
-                  (r.outcome === 'avg_length_of_stay_days'
-                    ? 'Length of stay'
-                    : r.outcome)}
-              </span>
-              <strong>{(100 * r.r_squared).toFixed(1)}%</strong>
-            </div>
-          ))}
-      </section>
-    </>
-  );
+import './dashboard.css';
+import './styles/intelligence.css';
+const destinations = [['home', 'Health Atlas home'], ['inventory', 'Pharmaceutical Inventory Intelligence'], ...views];
+
+function readRoute() {
+  const [page, query] = location.hash.slice(1).split('?');
+  const params = new URLSearchParams(query);
+  return {
+    page: destinations.some(([id]) => id === page) ? page :
+      page === 'key-findings' || page === 'methodology' ? 'regional-intelligence' : 'home',
+    showFindings: page === 'key-findings' || page === 'methodology',
+    regionId: params.get('region'),
+    requestedYear: Number(params.get('year')),
+    inventoryView: params.get('view'),
+  };
 }
 function Dashboard() {
-  const [view, setView] = useState(views[0]);
+  const [route, setRoute] = useState(readRoute);
+  const { page } = route;
+  const menu = useRef(null);
+  const workspaceName = page === 'inventory' ? 'Inventory' : views.find(([id]) => id === page)?.[1];
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
+  useEffect(() => {
+    const updateRoute = () => setRoute(readRoute());
+    window.addEventListener('hashchange', updateRoute);
+    return () => window.removeEventListener('hashchange', updateRoute);
+  }, []);
+  useEffect(() => {
+    const desktop = matchMedia('(min-width: 901px)');
+    const closeDrawer = (event) => {
+      if (event.matches && menu.current?.open) menu.current.close();
+    };
+    desktop.addEventListener('change', closeDrawer);
+    return () => desktop.removeEventListener('change', closeDrawer);
+  }, []);
+  useEffect(() => {
+    if (!route.showFindings) window.scrollTo(0, 0);
+  }, [page, route.showFindings]);
+  useEffect(() => {
+    if (!route.showFindings || !data) return;
+    const section = document.getElementById('key-findings');
+    section?.focus({ preventScroll: true });
+    section?.scrollIntoView();
+  }, [route, data]);
   useEffect(() => {
     loadDashboard()
       .then(setData)
       .catch((e) => setError(e.message));
   }, []);
   return (
-    <div className="layout">
-      <a className="skip" href="#content">
+    <div className={'layout rail' + (page === 'home' ? ' portalLayout' : ' appShell')}>
+      <a className="skip" href="#content" onClick={(event) => {
+        event.preventDefault();
+        document.getElementById('content').focus();
+      }}>
         Skip to content
       </a>
-      <aside>
-        <div className="brand">
-          <b>H</b> Health Track
-        </div>
-        <nav aria-label="Dashboard views">
-          {views.map((label, i) => (
-            <button
-              key={label}
-              aria-current={label === view ? 'page' : undefined}
-              onClick={() => setView(label)}
-            >
-              <span aria-hidden="true">{['▦', '◉', '≡'][i]}</span>
-              {label}
-            </button>
-          ))}
-        </nav>
-        <small>SDG 12 · Health systems</small>
-      </aside>
-      <main id="content">
-        <div className="top">
-          Health systems dashboard <span>Synthetic data</span>
-        </div>
-        <article>
-          {error ? (
+      {page !== 'home' && <>
+        <aside className="workspaceSidebar" aria-label="Health Atlas navigation">
+          <WorkspaceNavigation route={route} />
+        </aside>
+        <dialog className="workspaceDrawer" ref={menu} aria-label="Health Atlas navigation">
+          <button className="workspaceClose" type="button" aria-label="Close navigation"
+            onClick={() => menu.current.close()}><WorkspaceIcon name="close" /></button>
+          <WorkspaceNavigation route={route} onNavigate={() => menu.current.close()} />
+        </dialog>
+      </>}
+      <main id="content" tabIndex={-1}>
+        {page !== 'home' && <div className="workspaceTop">
+          <button className="workspaceToggle" type="button" aria-label="Open navigation" aria-haspopup="dialog"
+            onClick={() => menu.current.showModal()}><WorkspaceIcon name="menu" /></button>
+          <div><a href="#home">Health Atlas</a><span aria-hidden="true"> / </span>{workspaceName}</div>
+          <span className="workspaceData">Simulated data</span>
+        </div>}
+        <article key={page}>
+          {page === 'home' ? (
+            <Landing workforce={data} />
+          ) : page === 'inventory' ? (
+            <Inventory requestedView={route.inventoryView} />
+          ) : error ? (
             <p role="alert">
               {error} <button onClick={() => location.reload()}>Retry</button>
             </p>
           ) : !data ? (
             <p role="status">Loading regional results…</p>
-          ) : view === views[0] ? (
+          ) : page === 'regional-intelligence' ? (
             <Rankings data={data} />
-          ) : view === views[1] ? (
+          ) : page === 'resource-efficiency' ? (
             <Spending rows={data.frontier} />
+          ) : page === 'comparative-explorer' ? (
+            <ComparativeExplorer data={data} />
+          ) : page === 'regional-deep-dive' ? (
+            <RegionalDeepDive data={data} regionId={route.regionId} requestedYear={route.requestedYear} />
+          ) : page === 'fragility-anatomy' ? (
+            <FragilityAnatomy data={data} />
           ) : (
-            <Guide models={data.models} />
+            <BenchmarkIntelligence rows={data.frontier} />
           )}
         </article>
       </main>
@@ -105,3 +116,11 @@ function Dashboard() {
   );
 }
 createRoot(document.getElementById('root')).render(<Dashboard />);
+import './styles/command.css';
+
+import './styles/workbench.css';
+import './features/analysis/analysis.css';
+import './features/analysis/labs.css';
+import './features/inventory/inventory.css';
+import './styles/portal.css';
+import './styles/workspace.css';
