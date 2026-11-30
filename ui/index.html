@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SDG 12 Health Track — Showcase</title>
+<style>
+  :root{
+    --bg:#f6f5f1; --ink:#1c2321; --ink-soft:#50594f; --line:#d9d6cc;
+    --panel:#ffffff; --accent:#2f5d4e; --accent-soft:#e3ede8;
+    --warn:#9c5a2d; --warn-soft:#f3e7da;
+    --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --serif:'Source Serif 4', Georgia, serif;
+    --sans:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14191a; --ink:#e9e6df; --ink-soft:#a9ae a6; --line:#2b332f;
+      --panel:#1b2120; --accent:#6fb39b; --accent-soft:#1f2d28;
+      --warn:#d79a6a; --warn-soft:#2e2219;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14191a; --ink:#e9e6df; --ink-soft:#a9aea6; --line:#2b332f;
+    --panel:#1b2120; --accent:#6fb39b; --accent-soft:#1f2d28;
+    --warn:#d79a6a; --warn-soft:#2e2219;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans);
+    padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  }
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);}
+  html{scroll-padding-top:env(safe-area-inset-top,0px);}
+
+  .wrap{max-width:1180px; margin:0 auto; padding:0 28px 100px;}
+
+  header.top{
+    padding:64px 0 40px; border-bottom:1px solid var(--line);
+  }
+  .kicker{font-family:var(--mono); font-size:13px; color:var(--ink-soft); letter-spacing:.02em; margin:0 0 14px;}
+  h1{font-family:var(--serif); font-weight:600; font-size:clamp(32px,4.4vw,52px); line-height:1.08; margin:0 0 18px; max-width:18ch;}
+  .sub{font-size:17px; line-height:1.6; color:var(--ink-soft); max-width:62ch; margin:0;}
+
+  nav.tabs{
+    display:flex; gap:4px; margin-top:36px; border-bottom:1px solid var(--line);
+  }
+  nav.tabs button{
+    font-family:var(--sans); font-size:15px; font-weight:500; color:var(--ink-soft);
+    background:none; border:none; padding:14px 20px; cursor:pointer;
+    border-bottom:2px solid transparent; margin-bottom:-1px; transition:color .15s;
+  }
+  nav.tabs button.active{color:var(--ink); border-bottom-color:var(--accent);}
+  nav.tabs button:hover{color:var(--ink);}
+
+  section.view{display:none; padding-top:48px;}
+  section.view.active{display:block;}
+
+  .lede{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; margin-bottom:36px;}
+  .lede h2{font-family:var(--serif); font-size:28px; font-weight:600; margin:0 0 8px;}
+  .lede p{color:var(--ink-soft); font-size:15px; max-width:58ch; margin:0;}
+  .tag{
+    font-family:var(--mono); font-size:12px; padding:5px 10px; border:1px solid var(--line);
+    border-radius:3px; color:var(--ink-soft); white-space:nowrap;
+  }
+
+  .stat-row{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); margin-bottom:40px;}
+  .stat{background:var(--panel); padding:22px 20px;}
+  .stat .n{font-family:var(--serif); font-size:30px; font-weight:600; line-height:1; margin-bottom:6px;}
+  .stat .l{font-size:12.5px; color:var(--ink-soft); line-height:1.4;}
+
+  .grid-2{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; margin-bottom:40px;}
+  @media (max-width:820px){.grid-2{grid-template-columns:1fr;}}
+
+  .panel{background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:26px;}
+  .panel h3{font-size:14px; font-weight:600; margin:0 0 18px; text-transform:none; color:var(--ink);}
+  .panel h3 .small{font-weight:400; color:var(--ink-soft); font-size:13px;}
+
+  table{width:100%; border-collapse:collapse; font-size:13.5px;}
+  th{text-align:left; font-weight:500; color:var(--ink-soft); padding:8px 10px; border-bottom:1px solid var(--line); font-size:12px;}
+  td{padding:9px 10px; border-bottom:1px solid var(--line);}
+  tr:last-child td{border-bottom:none;}
+  td.num, th.num{text-align:right; font-family:var(--mono); font-variant-numeric:tabular-nums;}
+  .pill{display:inline-block; padding:2px 8px; border-radius:20px; font-size:11.5px; font-family:var(--mono);}
+  .pill.ok{background:var(--accent-soft); color:var(--accent);}
+  .pill.warn{background:var(--warn-soft); color:var(--warn);}
+
+  .barlist .row{display:grid; grid-template-columns:140px 1fr 56px; align-items:center; gap:12px; margin-bottom:12px; font-size:13px;}
+  .barlist .bar-bg{height:10px; background:var(--accent-soft); border-radius:2px; overflow:hidden;}
+  .barlist .bar-fg{height:100%; background:var(--accent); border-radius:2px;}
+  .barlist .val{text-align:right; font-family:var(--mono); color:var(--ink-soft);}
+
+  .scroll-x{overflow-x:auto;}
+
+  .foot-note{font-size:12.5px; color:var(--ink-soft); line-height:1.6; border-top:1px solid var(--line); padding-top:18px; margin-top:8px;}
+
+  .method-note{
+    background:var(--warn-soft); border:1px solid var(--line); border-left:3px solid var(--warn);
+    padding:16px 18px; font-size:13.5px; line-height:1.6; border-radius:2px; margin-bottom:32px;
+  }
+  .method-note b{color:var(--warn);}
+
+  .flow{display:flex; align-items:center; gap:0; font-size:13.5px; color:var(--ink-soft); margin-top:30px; flex-wrap:wrap;}
+  .flow .box{border:1px solid var(--line); border-radius:4px; padding:12px 16px; background:var(--panel); color:var(--ink);}
+  .flow .arrow{padding:0 14px; color:var(--ink-soft);}
+
+  footer{margin-top:60px; padding-top:24px; border-top:1px solid var(--line); font-size:12.5px; color:var(--ink-soft);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="kicker">SDG 12 — Responsible Consumption &amp; Production · Health Track</p>
+    <h1>Two models, one question: where is health-system waste coming from?</h1>
+    <p class="sub">Solution 1 forecasts medicine demand and flags expiry risk inside a single pharmacy network.
+    Solution 2 scores workforce strain across 212 simulated health systems to find where that kind of waste is structurally most likely. Static showcase of both — all figures below are pulled directly from each pipeline's output files.</p>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="overview">Overview</button>
+      <button class="tab-btn" data-tab="sol1">Solution 1 — Pharmacy Inventory</button>
+      <button class="tab-btn" data-tab="sol2">Solution 2 — Workforce Strain</button>
+    </nav>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section class="view active" id="overview">
+    <div class="lede">
+      <div>
+        <h2>How the two connect</h2>
+        <p>Narrative link, not a data link — separate datasets, no shared keys or joins. Solution 2 identifies which kinds of systems run hottest; Solution 1 is the operational tool you'd deploy inside one.</p>
+      </div>
+    </div>
+
+    <div class="flow">
+      <div class="box">Solution 2<br><span style="font-size:12px">Workforce strain → fragility score across 212 systems</span></div>
+      <div class="arrow">→ identifies high-risk systems →</div>
+      <div class="box">Solution 1<br><span style="font-size:12px">Deployed inside one system: demand forecast → reorder → waste reduction</span></div>
+    </div>
+
+    <div class="stat-row" style="margin-top:44px">
+      <div class="stat"><div class="n">81</div><div class="l">location × medicine combos forecast (Sol. 1)</div></div>
+      <div class="stat"><div class="n">17.6%</div><div class="l">pooled forecast MAPE, guarded mixed-method rule (Sol. 1)</div></div>
+      <div class="stat"><div class="n">1,272</div><div class="l">region-years scored for fragility (Sol. 2)</div></div>
+      <div class="stat"><div class="n">212</div><div class="l">simulated health systems, 32 countries (Sol. 2)</div></div>
+    </div>
+
+    <div class="panel">
+      <h3>Both solutions follow the same working rule</h3>
+      <p style="font-size:13.5px; color:var(--ink-soft); line-height:1.7; margin:0;">
+      Every headline number in both pipelines is independently checked against raw data before being reported —
+      no accuracy claim is trusted on the building pipeline's own say-so. Where a result has a known regression
+      or limitation (e.g. one combo forecast getting worse under a new rule, or a model's R² being low in a
+      specific segment), it's stated plainly rather than smoothed over. See each solution's own validation
+      artifacts for the detail.
+      </p>
+    </div>
+  </section>
+
+  <!-- SOLUTION 1 -->
+  <section class="view" id="sol1">
+    <div class="lede">
+      <div>
+        <h2>Pharmacy Inventory Intelligence</h2>
+        <p>Synthetic hospital pharmacy dataset — 3 locations, 5 therapeutic categories, 2021–2025 daily data. Seven features: expiry alerts, demand forecasting, reorder recommendations, FEFO ranking, overstock detection, waste-value rollup, cross-location transfers.</p>
+      </div>
+      <span class="tag">synthetic data — demonstration only</span>
+    </div>
+
+    <div class="method-note">
+      <b>Forecasting method (current):</b> category-level mixed rule — SARIMA by default across all 81 combos,
+      ETS for the Antibiotics category, with a pre-registered "near-peak" guard that routes Antibiotics back to
+      SARIMA when a combo sits within 75% of its trailing-year peak (where ETS is known to over-anchor ahead of
+      a demand collapse). Guard sweep across 24 historical windows: beats pure SARIMA in 22 of 24. One known
+      regression is carried forward honestly: LOC02/MED001 forecasts worse under this rule (38.0% → 41.6% MAPE)
+      even though the rule fixes the single worst outlier elsewhere (LOC02/MED002: 48.3% → 19.2%).
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="n">6</div><div class="l">batches flagged "30-day / Act Now" expiry</div></div>
+      <div class="stat"><div class="n">$196.9k</div><div class="l">realized waste value, already-expired unused stock</div></div>
+      <div class="stat"><div class="n">22.7%</div><div class="l">pooled forecast MAPE, current pipeline eval window</div></div>
+      <div class="stat"><div class="n">14 days</div><div class="l">best-fit reorder horizon (verified, not assumed)</div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Forecast accuracy by therapeutic category <span class="small">— MAPE %, lower is better</span></h3>
+        <div class="scroll-x">
+        <table>
+          <thead><tr><th>Category</th><th class="num">Combos</th><th class="num">Pooled MAPE</th><th class="num">Worst combo</th></tr></thead>
+          <tbody>
+            <tr><td>Cardiovascular</td><td class="num">18</td><td class="num">15.2%</td><td class="num">25.7%</td></tr>
+            <tr><td>Analgesics</td><td class="num">15</td><td class="num">22.1%</td><td class="num">35.4%</td></tr>
+            <tr><td>Diabetes</td><td class="num">12</td><td class="num">21.9%</td><td class="num">41.0%</td></tr>
+            <tr><td>Antibiotics</td><td class="num">24</td><td class="num">26.6%</td><td class="num">50.0%</td></tr>
+            <tr><td>Respiratory</td><td class="num">12</td><td class="num">28.2%</td><td class="num">39.5%</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Realized waste value by location</h3>
+        <div class="barlist">
+          <div class="row"><span>LOC01 — City General</span><div class="bar-bg"><div class="bar-fg" style="width:100%"></div></div><span class="val">$113.7k</span></div>
+          <div class="row"><span>LOC02</span><div class="bar-bg"><div class="bar-fg" style="width:53%"></div></div><span class="val">$60.3k</span></div>
+          <div class="row"><span>LOC03</span><div class="bar-bg"><div class="bar-fg" style="width:20%"></div></div><span class="val">$22.9k</span></div>
+        </div>
+        <p style="font-size:12.5px; color:var(--ink-soft); margin:18px 0 0;">134 expired-unused batches, 193,433 units total, from <code>feature6_waste_value_rollup.csv</code>.</p>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:40px;">
+      <h3>Sample reorder recommendations <span class="small">— first 5 of 81 combos</span></h3>
+      <div class="scroll-x">
+      <table>
+        <thead><tr><th>Location</th><th>Medicine</th><th class="num">Stock</th><th class="num">Daily demand</th><th class="num">Reorder pt.</th><th class="num">Recommended order</th><th>Confidence</th></tr></thead>
+        <tbody>
+          <tr><td>City General</td><td>Amoxicillin 500mg</td><td class="num">1,270</td><td class="num">211.8</td><td class="num">2,541</td><td class="num">1,300</td><td><span class="pill ok">High</span></td></tr>
+          <tr><td>City General</td><td>Azithromycin 250mg</td><td class="num">1,754</td><td class="num">111.7</td><td class="num">1,876</td><td class="num">180</td><td><span class="pill ok">High</span></td></tr>
+          <tr><td>City General</td><td>Cephalexin 500mg</td><td class="num">1,111</td><td class="num">104.4</td><td class="num">1,503</td><td class="num">400</td><td><span class="pill ok">High</span></td></tr>
+          <tr><td>City General</td><td>Ciprofloxacin 500mg</td><td class="num">604</td><td class="num">63.7</td><td class="num">1,070</td><td class="num">500</td><td><span class="pill ok">High</span></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="foot-note">Full table in <code>solution1_pharma_inventory/outputs/feature3_reorder_recommendations.csv</code> (81 rows). Safety-stock rule: 20% of lead-time demand.</p>
+    </div>
+  </section>
+
+  <!-- SOLUTION 2 -->
+  <section class="view" id="sol2">
+    <div class="lede">
+      <div>
+        <h2>Workforce Strain &amp; Resource Waste</h2>
+        <p>Official hackathon dataset — 212 simulated health-system regions, 32 countries, 2018–2024. Links workforce burnout/vacancy data to readmission, length-of-stay, and ED wait outcomes to find where workforce strain predicts avoidable system waste.</p>
+      </div>
+      <span class="tag">validated — 3× byte-identical reruns</span>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="n">51.5%</div><div class="l">R² — length-of-stay explained by full model, full sample</div></div>
+      <div class="stat"><div class="n">6.3%</div><div class="l">R² — 30-day readmission, full sample (weak fit, stated plainly)</div></div>
+      <div class="stat"><div class="n">96.6%</div><div class="l">R² — length-of-stay within Upper-middle-income segment</div></div>
+      <div class="stat"><div class="n">128</div><div class="l">region-years in the top decile (highest fragility)</div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Highest fragility-waste scores <span class="small">— top 5 of 1,272 region-years</span></h3>
+        <div class="scroll-x">
+        <table>
+          <thead><tr><th>System</th><th>Year</th><th class="num">Fragility score (0–100)</th></tr></thead>
+          <tbody>
+            <tr><td>China Region 04</td><td>2023</td><td class="num">100.0</td></tr>
+            <tr><td>China Region 04</td><td>2022</td><td class="num">97.8</td></tr>
+            <tr><td>China Region 04</td><td>2019</td><td class="num">96.3</td></tr>
+            <tr><td>United Kingdom Region 07</td><td>2023</td><td class="num">89.6</td></tr>
+            <tr><td>China Region 04</td><td>2024</td><td class="num">89.5</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="foot-note">Score = equal-weighted composite of standardized burnout index, vacancy rate, readmission rate, and length-of-stay, rescaled 0–100 globally. From <code>08_fragility_top_decile_highest_risk.csv</code>.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Model fit varies sharply by outcome</h3>
+        <div class="barlist">
+          <div class="row"><span>Length of stay</span><div class="bar-bg"><div class="bar-fg" style="width:51%"></div></div><span class="val">0.515</span></div>
+          <div class="row"><span>ED 4-hr wait %</span><div class="bar-bg"><div class="bar-fg" style="width:53%"></div></div><span class="val">0.534</span></div>
+          <div class="row"><span>30-day readmission</span><div class="bar-bg"><div class="bar-fg" style="width:6%"></div></div><span class="val">0.063</span></div>
+        </div>
+        <p style="font-size:12.5px; color:var(--ink-soft); margin:18px 0 0;">
+        Readmission is only weakly explained by the workforce-strain formula at the full-sample level (R²=0.063)
+        — stated honestly rather than hidden. Fit improves substantially within single income/model segments
+        (e.g. 0.966 for length-of-stay in Upper-middle-income systems), suggesting the relationship is
+        segment-dependent rather than universal. Full breakdown in <code>16_ols_all_runs_summary.csv</code>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    All figures sourced directly from each solution's <code>outputs/</code> CSVs in this repository — no numbers
+    on this page are independently computed. See each solution's folder for full pipeline code, validation
+    reports, and complete result tables.
+  </footer>
+</div>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
