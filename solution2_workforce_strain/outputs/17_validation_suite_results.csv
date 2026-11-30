@@ -1,0 +1,31 @@
+suite_section,check,detail,passed,n_total,n_pass
+S1,nulls in fact formula columns,all zero,True,8,8
+S1,nulls in workforce formula columns,all zero,True,8,8
+S1,nulls in health_system formula columns,all zero,True,5,5
+S1,nulls in country formula columns,all zero,True,5,5
+S1,nulls in date formula columns,all zero,True,4,4
+S1,fact x date join cardinality,"many_to_one enforced, 5,936 rows kept",True,5936,5936
+S1,fact.country_id == health_system.country_id for all 212 regions,0 mismatches across 212 regions,True,212,212
+S1,workforce.date_id is always Q4 of survey_year,True,True,1484,1484
+S1,date.pandemic_phase matches official phase date ranges,Pre 2018Q1-2020Q1 / Acute 2020Q2-2021Q3 / Recovery 2021Q4-2022Q4 / Post 2023Q1-2024Q4,True,4,4
+S1,"fact (system_id, date_id) unique",,True,5936,5936
+S1,"workforce (system_id, survey_year) unique",,True,1484,1484
+S2,"annual averages: one code path (4 metrics x 1,272 region-years)",exact float equality 4169/5088; within 1e-9 tolerance 5088/5088; max abs diff 1.421e-14; failures=none,True,5088,5088
+S2,supplementary: excess_mortality_per_100k annual avg same path,1272/1272 within tolerance,True,1272,1272
+S1,lagged join: every 2019-2024 quarter matched to prior-year survey,0 unmatched rows (nulls),True,5088,5088
+S1,"same-year join 1:1, no fan-out","1,484 rows in = 1,484 rows out",True,1484,1484
+S1,every region has Pre-Pandemic rows for its LOS baseline (9 quarters),"min=9, max=9",True,212,212
+S1,peer benchmark cell size >= 4 regions (fallback rule of Spec 4.2),0 of 336 cells needed the income_group-only fallback,True,336,336
+S1,income_group x year cells have >= 2 regions (stdev defined),min cell size = 16,True,24,24
+S1,z-score defined for all rows: burnout_index_prior_year_q4_survey,0 nulls,True,1272,1272
+S1,z-score defined for all rows: vacancy_rate_pct_prior_year_q4_survey,0 nulls,True,1272,1272
+S1,z-score defined for all rows: readmission_30d_pct_annual_avg,0 nulls,True,1272,1272
+S1,z-score defined for all rows: avg_length_of_stay_days_annual_avg,0 nulls,True,1272,1272
+S3,"rescaling constants identical for row 1 and row 1,272","min used -1.375999865030475, max used 2.236020122049906 (same single constants; dataset-wide min/max by construction)",True,1272,1272
+S3,"rescaled score spans 0-100 (min row -> 0, max row -> 100)","min=0.0000000000, max=100.0000000000",True,1272,1272
+S4,"dual-benchmark disagreement rate computed for ALL 1,272 region-years: readmission","disagreement = 25.8% (328 of 1,272)",True,1272,328
+S4,"dual-benchmark disagreement rate computed for ALL 1,272 region-years: excess_mortality","disagreement = 25.1% (319 of 1,272)",True,1272,319
+S4,"dual-benchmark disagreement rate computed for ALL 1,272 region-years: ed_4hr","disagreement = 35.1% (447 of 1,272)",True,1272,447
+S4,headline benchmark choice justified by measured disagreement,max disagreement 35.1% -> headline uses income_median,True,1272,1272
+S1,OLS input rows complete (no nulls -> N reported exactly),0 nulls in predictor/outcome columns,True,5088,5088
+S5,every metric-bearing column header states its grain,57/57 labelled; failures=none,True,57,57

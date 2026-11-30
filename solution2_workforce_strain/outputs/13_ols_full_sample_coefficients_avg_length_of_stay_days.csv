@@ -1,0 +1,14 @@
+outcome_variable,outcome_grain_label,model,term,workforce_predictor_grain_label,coefficient,std_error,ci95_low,ci95_high,p_value,statistically_meaningful_p_lt_0_05
+avg_length_of_stay_days,single quarter (following year),full sample,Intercept,n/a,11.632946,0.406744,10.835553,12.430339,6.283454400564337e-167,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(income_group)[T.Low income],categorical control (country-level attribute),-8.767827,0.234749,-9.228036,-8.307619,5.681189486880218e-270,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(income_group)[T.Lower middle income],categorical control (country-level attribute),-8.920541,0.239737,-9.390529,-8.450553,3.443177384005632e-268,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(income_group)[T.Upper middle income],categorical control (country-level attribute),-7.513139,0.158087,-7.823057,-7.203221,0.0,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(healthcare_model)[T.Bismarck],categorical control (country-level attribute),2.674965,0.080797,2.516569,2.833362,8.386958079330979e-218,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(healthcare_model)[T.National Health Insurance],categorical control (country-level attribute),2.666105,0.101648,2.466831,2.86538,2.6194626343402422e-142,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(healthcare_model)[T.Out-of-Pocket Led],categorical control (country-level attribute),1.252909,0.186014,0.888243,1.617576,1.813887496157752e-11,True
+avg_length_of_stay_days,single quarter (following year),full sample,C(healthcare_model)[T.Private Insurance Led],categorical control (country-level attribute),3.519329,0.268462,2.993026,4.045631,1.2302191446969148e-38,True
+avg_length_of_stay_days,single quarter (following year),full sample,burnout_index_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",0.029224,0.006743,0.016004,0.042444,1.4949113640666581e-05,True
+avg_length_of_stay_days,single quarter (following year),full sample,vacancy_rate_pct_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",-0.083693,0.014358,-0.11184,-0.055545,5.917891722075078e-09,True
+avg_length_of_stay_days,single quarter (following year),full sample,doctors_per_1000_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",-0.769487,0.052034,-0.871495,-0.667478,1.7602619234736165e-48,True
+avg_length_of_stay_days,single quarter (following year),full sample,nurses_per_1000_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",0.267489,0.01727,0.233632,0.301347,6.635155941774349e-53,True
+avg_length_of_stay_days,single quarter (following year),full sample,health_spend_per_capita_usd_same_quarter,same quarter as outcome (quarterly),-0.001035,3.4e-05,-0.001103,-0.000968,1.0940303505009033e-183,True

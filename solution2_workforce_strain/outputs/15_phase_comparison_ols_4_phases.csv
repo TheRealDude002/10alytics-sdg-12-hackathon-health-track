@@ -1,0 +1,13 @@
+pandemic_phase_of_outcome_quarter,outcome,n,burnout_index_prior_year_q4_survey_beta,burnout_index_prior_year_q4_survey_p_value,vacancy_rate_pct_prior_year_q4_survey_beta,vacancy_rate_pct_prior_year_q4_survey_p_value,adj_r_squared
+Pre-Pandemic,readmission_30d_pct,1060,-0.00915,0.5829686648321165,0.047209,0.173563,0.054146
+Pre-Pandemic,avg_length_of_stay_days,1060,-0.022244,0.24155879919082626,-0.122526,0.001974,0.529156
+Pre-Pandemic,ed_4hr_pct,1060,-0.136255,0.0003262406067800223,0.096633,0.219392,0.575186
+Acute Pandemic,readmission_30d_pct,1272,-0.044436,0.0011004813391967145,0.096843,0.000866,0.062038
+Acute Pandemic,avg_length_of_stay_days,1272,-0.010743,0.5013206024836425,-0.116215,0.000676,0.525911
+Acute Pandemic,ed_4hr_pct,1272,-0.451726,6.351798352854367e-25,0.029408,0.748133,0.482555
+Recovery,readmission_30d_pct,1060,-0.036345,0.03180516385530605,0.08029,0.003472,0.05069
+Recovery,avg_length_of_stay_days,1060,-0.030238,0.10380232000927,-0.089749,0.002943,0.534567
+Recovery,ed_4hr_pct,1060,-0.152601,0.0030961335021881912,0.084662,0.310529,0.545868
+Post-Pandemic,readmission_30d_pct,1696,-0.039246,0.0015175641332700227,0.053986,0.003023,0.060722
+Post-Pandemic,avg_length_of_stay_days,1696,-0.045657,0.0015911329817255675,-0.039937,0.060253,0.527808
+Post-Pandemic,ed_4hr_pct,1696,-0.184007,7.057607212406712e-07,-0.047334,0.384187,0.547273

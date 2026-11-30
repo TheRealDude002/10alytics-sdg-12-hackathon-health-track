@@ -1,0 +1,16 @@
+category,top_decile_region_years,cut
+European Region,55,who_region
+Western Pacific Region,51,who_region
+African Region,16,who_region
+Eastern Mediterranean Region,3,who_region
+Region of the Americas,2,who_region
+South-East Asia Region,1,who_region
+High income,84,income_group
+Upper middle income,24,income_group
+Low income,14,income_group
+Lower middle income,6,income_group
+Beveridge,48,healthcare_model
+National Health Insurance,47,healthcare_model
+Bismarck,21,healthcare_model
+Out-of-Pocket Led,11,healthcare_model
+Private Insurance Led,1,healthcare_model

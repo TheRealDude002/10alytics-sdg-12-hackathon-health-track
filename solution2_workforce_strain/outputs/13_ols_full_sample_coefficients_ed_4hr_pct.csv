@@ -1,0 +1,14 @@
+outcome_variable,outcome_grain_label,model,term,workforce_predictor_grain_label,coefficient,std_error,ci95_low,ci95_high,p_value,statistically_meaningful_p_lt_0_05
+ed_4hr_pct,single quarter (following year),full sample,Intercept,n/a,128.479138,1.247773,126.032964,130.925312,0.0,True
+ed_4hr_pct,single quarter (following year),full sample,C(income_group)[T.Low income],categorical control (country-level attribute),-25.255833,0.720142,-26.667622,-23.844045,1.8006616783137955e-241,True
+ed_4hr_pct,single quarter (following year),full sample,C(income_group)[T.Lower middle income],categorical control (country-level attribute),-14.139871,0.735444,-15.581659,-12.698083,1.41965004796755e-79,True
+ed_4hr_pct,single quarter (following year),full sample,C(income_group)[T.Upper middle income],categorical control (country-level attribute),-6.030236,0.484965,-6.980977,-5.079496,5.474912392082039e-35,True
+ed_4hr_pct,single quarter (following year),full sample,C(healthcare_model)[T.Bismarck],categorical control (country-level attribute),-1.419223,0.247861,-1.905138,-0.933308,1.0881585832581797e-08,True
+ed_4hr_pct,single quarter (following year),full sample,C(healthcare_model)[T.National Health Insurance],categorical control (country-level attribute),-5.522885,0.311827,-6.134202,-4.911569,3.717770569268005e-68,True
+ed_4hr_pct,single quarter (following year),full sample,C(healthcare_model)[T.Out-of-Pocket Led],categorical control (country-level attribute),-1.100877,0.570636,-2.21957,0.017817,0.053760606040419746,False
+ed_4hr_pct,single quarter (following year),full sample,C(healthcare_model)[T.Private Insurance Led],categorical control (country-level attribute),-1.322416,0.823566,-2.936961,0.292128,0.10839766546580999,False
+ed_4hr_pct,single quarter (following year),full sample,burnout_index_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",-0.717168,0.020687,-0.757723,-0.676613,1.51608026651256e-236,True
+ed_4hr_pct,single quarter (following year),full sample,vacancy_rate_pct_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",0.100907,0.044046,0.014558,0.187255,0.02200701301446649,True
+ed_4hr_pct,single quarter (following year),full sample,doctors_per_1000_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",-1.865888,0.159625,-2.178821,-1.552955,3.619080813114146e-31,True
+ed_4hr_pct,single quarter (following year),full sample,nurses_per_1000_prior_year_q4_survey,"Q4 snapshot, PRIOR year (forward-lagged per Spec 2.1)",0.22393,0.05298,0.120066,0.327794,2.4133887594672505e-05,True
+ed_4hr_pct,single quarter (following year),full sample,health_spend_per_capita_usd_same_quarter,same quarter as outcome (quarterly),-0.000111,0.000105,-0.000318,9.6e-05,0.29256179294356344,False

@@ -1,0 +1,337 @@
+income_group,healthcare_model,date_id,peer_benchmark_readmission_30d_pct_p25_peer_cell_quarterly,peer_cell_region_count,peer_benchmark_income_only_quarterly,benchmark_basis,peer_benchmark_readmission_30d_pct_p25_used_quarterly
+High income,Beveridge,1,11.875,76,11.875,peer_cell (income_group x healthcare_model),11.875
+High income,Beveridge,2,11.65,76,11.8,peer_cell (income_group x healthcare_model),11.65
+High income,Beveridge,3,11.6,76,11.6,peer_cell (income_group x healthcare_model),11.6
+High income,Beveridge,4,12.1,76,11.975,peer_cell (income_group x healthcare_model),12.1
+High income,Beveridge,5,11.95,76,11.8,peer_cell (income_group x healthcare_model),11.95
+High income,Beveridge,6,11.875,76,11.875,peer_cell (income_group x healthcare_model),11.875
+High income,Beveridge,7,11.875,76,11.875,peer_cell (income_group x healthcare_model),11.875
+High income,Beveridge,8,11.475,76,11.375,peer_cell (income_group x healthcare_model),11.475
+High income,Beveridge,9,12.2,76,12.075,peer_cell (income_group x healthcare_model),12.2
+High income,Beveridge,10,12.075,76,11.9,peer_cell (income_group x healthcare_model),12.075
+High income,Beveridge,11,11.975,76,11.975,peer_cell (income_group x healthcare_model),11.975
+High income,Beveridge,12,11.6,76,11.6,peer_cell (income_group x healthcare_model),11.6
+High income,Beveridge,13,11.675,76,11.7,peer_cell (income_group x healthcare_model),11.675
+High income,Beveridge,14,11.775,76,11.8,peer_cell (income_group x healthcare_model),11.775
+High income,Beveridge,15,11.8,76,11.8,peer_cell (income_group x healthcare_model),11.8
+High income,Beveridge,16,11.3,76,11.4,peer_cell (income_group x healthcare_model),11.3
+High income,Beveridge,17,11.95,76,11.7,peer_cell (income_group x healthcare_model),11.95
+High income,Beveridge,18,11.975,76,11.6,peer_cell (income_group x healthcare_model),11.975
+High income,Beveridge,19,12.0,76,12.0,peer_cell (income_group x healthcare_model),12.0
+High income,Beveridge,20,11.9,76,11.9,peer_cell (income_group x healthcare_model),11.9
+High income,Beveridge,21,11.675,76,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Beveridge,22,11.975,76,11.9,peer_cell (income_group x healthcare_model),11.975
+High income,Beveridge,23,11.675,76,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Beveridge,24,11.9,76,12.0,peer_cell (income_group x healthcare_model),11.9
+High income,Beveridge,25,11.9,76,11.9,peer_cell (income_group x healthcare_model),11.9
+High income,Beveridge,26,11.875,76,11.875,peer_cell (income_group x healthcare_model),11.875
+High income,Beveridge,27,11.7,76,12.0,peer_cell (income_group x healthcare_model),11.7
+High income,Beveridge,28,11.975,76,11.8,peer_cell (income_group x healthcare_model),11.975
+High income,Bismarck,1,11.775,48,11.875,peer_cell (income_group x healthcare_model),11.775
+High income,Bismarck,2,12.025,48,11.8,peer_cell (income_group x healthcare_model),12.025
+High income,Bismarck,3,11.675,48,11.6,peer_cell (income_group x healthcare_model),11.675
+High income,Bismarck,4,11.75,48,11.975,peer_cell (income_group x healthcare_model),11.75
+High income,Bismarck,5,11.7,48,11.8,peer_cell (income_group x healthcare_model),11.7
+High income,Bismarck,6,11.625,48,11.875,peer_cell (income_group x healthcare_model),11.625
+High income,Bismarck,7,12.075,48,11.875,peer_cell (income_group x healthcare_model),12.075
+High income,Bismarck,8,11.3,48,11.375,peer_cell (income_group x healthcare_model),11.3
+High income,Bismarck,9,11.85,48,12.075,peer_cell (income_group x healthcare_model),11.85
+High income,Bismarck,10,11.675,48,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Bismarck,11,11.7,48,11.975,peer_cell (income_group x healthcare_model),11.7
+High income,Bismarck,12,11.575,48,11.6,peer_cell (income_group x healthcare_model),11.575
+High income,Bismarck,13,11.775,48,11.7,peer_cell (income_group x healthcare_model),11.775
+High income,Bismarck,14,11.65,48,11.8,peer_cell (income_group x healthcare_model),11.65
+High income,Bismarck,15,11.475,48,11.8,peer_cell (income_group x healthcare_model),11.475
+High income,Bismarck,16,11.55,48,11.4,peer_cell (income_group x healthcare_model),11.55
+High income,Bismarck,17,11.375,48,11.7,peer_cell (income_group x healthcare_model),11.375
+High income,Bismarck,18,11.4,48,11.6,peer_cell (income_group x healthcare_model),11.4
+High income,Bismarck,19,11.8,48,12.0,peer_cell (income_group x healthcare_model),11.8
+High income,Bismarck,20,11.85,48,11.9,peer_cell (income_group x healthcare_model),11.85
+High income,Bismarck,21,12.125,48,11.9,peer_cell (income_group x healthcare_model),12.125
+High income,Bismarck,22,11.675,48,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Bismarck,23,12.05,48,11.9,peer_cell (income_group x healthcare_model),12.05
+High income,Bismarck,24,11.675,48,12.0,peer_cell (income_group x healthcare_model),11.675
+High income,Bismarck,25,11.8,48,11.9,peer_cell (income_group x healthcare_model),11.8
+High income,Bismarck,26,12.15,48,11.875,peer_cell (income_group x healthcare_model),12.15
+High income,Bismarck,27,12.1,48,12.0,peer_cell (income_group x healthcare_model),12.1
+High income,Bismarck,28,11.0,48,11.8,peer_cell (income_group x healthcare_model),11.0
+High income,National Health Insurance,1,12.5,24,11.875,peer_cell (income_group x healthcare_model),12.5
+High income,National Health Insurance,2,12.975,24,11.8,peer_cell (income_group x healthcare_model),12.975
+High income,National Health Insurance,3,11.95,24,11.6,peer_cell (income_group x healthcare_model),11.95
+High income,National Health Insurance,4,12.95,24,11.975,peer_cell (income_group x healthcare_model),12.95
+High income,National Health Insurance,5,12.95,24,11.8,peer_cell (income_group x healthcare_model),12.95
+High income,National Health Insurance,6,13.275,24,11.875,peer_cell (income_group x healthcare_model),13.275
+High income,National Health Insurance,7,11.675,24,11.875,peer_cell (income_group x healthcare_model),11.675
+High income,National Health Insurance,8,11.6,24,11.375,peer_cell (income_group x healthcare_model),11.6
+High income,National Health Insurance,9,12.25,24,12.075,peer_cell (income_group x healthcare_model),12.25
+High income,National Health Insurance,10,12.325,24,11.9,peer_cell (income_group x healthcare_model),12.325
+High income,National Health Insurance,11,12.7,24,11.975,peer_cell (income_group x healthcare_model),12.7
+High income,National Health Insurance,12,12.2,24,11.6,peer_cell (income_group x healthcare_model),12.2
+High income,National Health Insurance,13,12.075,24,11.7,peer_cell (income_group x healthcare_model),12.075
+High income,National Health Insurance,14,12.55,24,11.8,peer_cell (income_group x healthcare_model),12.55
+High income,National Health Insurance,15,12.95,24,11.8,peer_cell (income_group x healthcare_model),12.95
+High income,National Health Insurance,16,11.9,24,11.4,peer_cell (income_group x healthcare_model),11.9
+High income,National Health Insurance,17,12.475,24,11.7,peer_cell (income_group x healthcare_model),12.475
+High income,National Health Insurance,18,12.375,24,11.6,peer_cell (income_group x healthcare_model),12.375
+High income,National Health Insurance,19,12.95,24,12.0,peer_cell (income_group x healthcare_model),12.95
+High income,National Health Insurance,20,12.95,24,11.9,peer_cell (income_group x healthcare_model),12.95
+High income,National Health Insurance,21,13.375,24,11.9,peer_cell (income_group x healthcare_model),13.375
+High income,National Health Insurance,22,11.8,24,11.9,peer_cell (income_group x healthcare_model),11.8
+High income,National Health Insurance,23,12.6,24,11.9,peer_cell (income_group x healthcare_model),12.6
+High income,National Health Insurance,24,12.75,24,12.0,peer_cell (income_group x healthcare_model),12.75
+High income,National Health Insurance,25,12.475,24,11.9,peer_cell (income_group x healthcare_model),12.475
+High income,National Health Insurance,26,12.375,24,11.875,peer_cell (income_group x healthcare_model),12.375
+High income,National Health Insurance,27,12.65,24,12.0,peer_cell (income_group x healthcare_model),12.65
+High income,National Health Insurance,28,12.725,24,11.8,peer_cell (income_group x healthcare_model),12.725
+High income,Private Insurance Led,1,11.4,12,11.875,peer_cell (income_group x healthcare_model),11.4
+High income,Private Insurance Led,2,11.625,12,11.8,peer_cell (income_group x healthcare_model),11.625
+High income,Private Insurance Led,3,11.3,12,11.6,peer_cell (income_group x healthcare_model),11.3
+High income,Private Insurance Led,4,11.85,12,11.975,peer_cell (income_group x healthcare_model),11.85
+High income,Private Insurance Led,5,11.65,12,11.8,peer_cell (income_group x healthcare_model),11.65
+High income,Private Insurance Led,6,11.4,12,11.875,peer_cell (income_group x healthcare_model),11.4
+High income,Private Insurance Led,7,11.675,12,11.875,peer_cell (income_group x healthcare_model),11.675
+High income,Private Insurance Led,8,11.975,12,11.375,peer_cell (income_group x healthcare_model),11.975
+High income,Private Insurance Led,9,11.7,12,12.075,peer_cell (income_group x healthcare_model),11.7
+High income,Private Insurance Led,10,11.75,12,11.9,peer_cell (income_group x healthcare_model),11.75
+High income,Private Insurance Led,11,12.15,12,11.975,peer_cell (income_group x healthcare_model),12.15
+High income,Private Insurance Led,12,11.525,12,11.6,peer_cell (income_group x healthcare_model),11.525
+High income,Private Insurance Led,13,11.65,12,11.7,peer_cell (income_group x healthcare_model),11.65
+High income,Private Insurance Led,14,11.65,12,11.8,peer_cell (income_group x healthcare_model),11.65
+High income,Private Insurance Led,15,12.675,12,11.8,peer_cell (income_group x healthcare_model),12.675
+High income,Private Insurance Led,16,11.175,12,11.4,peer_cell (income_group x healthcare_model),11.175
+High income,Private Insurance Led,17,11.2,12,11.7,peer_cell (income_group x healthcare_model),11.2
+High income,Private Insurance Led,18,11.05,12,11.6,peer_cell (income_group x healthcare_model),11.05
+High income,Private Insurance Led,19,11.375,12,12.0,peer_cell (income_group x healthcare_model),11.375
+High income,Private Insurance Led,20,12.3,12,11.9,peer_cell (income_group x healthcare_model),12.3
+High income,Private Insurance Led,21,11.675,12,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Private Insurance Led,22,12.15,12,11.9,peer_cell (income_group x healthcare_model),12.15
+High income,Private Insurance Led,23,11.675,12,11.9,peer_cell (income_group x healthcare_model),11.675
+High income,Private Insurance Led,24,12.05,12,12.0,peer_cell (income_group x healthcare_model),12.05
+High income,Private Insurance Led,25,11.325,12,11.9,peer_cell (income_group x healthcare_model),11.325
+High income,Private Insurance Led,26,11.15,12,11.875,peer_cell (income_group x healthcare_model),11.15
+High income,Private Insurance Led,27,11.8,12,12.0,peer_cell (income_group x healthcare_model),11.8
+High income,Private Insurance Led,28,11.45,12,11.8,peer_cell (income_group x healthcare_model),11.45
+Low income,Beveridge,1,12.175,4,11.9,peer_cell (income_group x healthcare_model),12.175
+Low income,Beveridge,2,13.25,4,12.95,peer_cell (income_group x healthcare_model),13.25
+Low income,Beveridge,3,12.1,4,12.0,peer_cell (income_group x healthcare_model),12.1
+Low income,Beveridge,4,11.075,4,12.025,peer_cell (income_group x healthcare_model),11.075
+Low income,Beveridge,5,12.125,4,12.025,peer_cell (income_group x healthcare_model),12.125
+Low income,Beveridge,6,10.975,4,11.65,peer_cell (income_group x healthcare_model),10.975
+Low income,Beveridge,7,11.95,4,12.425,peer_cell (income_group x healthcare_model),11.95
+Low income,Beveridge,8,10.325,4,12.05,peer_cell (income_group x healthcare_model),10.325
+Low income,Beveridge,9,11.8,4,12.675,peer_cell (income_group x healthcare_model),11.8
+Low income,Beveridge,10,12.475,4,12.15,peer_cell (income_group x healthcare_model),12.475
+Low income,Beveridge,11,11.625,4,11.625,peer_cell (income_group x healthcare_model),11.625
+Low income,Beveridge,12,12.625,4,12.0,peer_cell (income_group x healthcare_model),12.625
+Low income,Beveridge,13,10.9,4,11.475,peer_cell (income_group x healthcare_model),10.9
+Low income,Beveridge,14,11.85,4,11.4,peer_cell (income_group x healthcare_model),11.85
+Low income,Beveridge,15,11.675,4,11.7,peer_cell (income_group x healthcare_model),11.675
+Low income,Beveridge,16,10.85,4,11.5,peer_cell (income_group x healthcare_model),10.85
+Low income,Beveridge,17,11.6,4,11.45,peer_cell (income_group x healthcare_model),11.6
+Low income,Beveridge,18,11.75,4,11.775,peer_cell (income_group x healthcare_model),11.75
+Low income,Beveridge,19,11.625,4,11.875,peer_cell (income_group x healthcare_model),11.625
+Low income,Beveridge,20,12.675,4,12.05,peer_cell (income_group x healthcare_model),12.675
+Low income,Beveridge,21,11.25,4,11.25,peer_cell (income_group x healthcare_model),11.25
+Low income,Beveridge,22,12.225,4,12.275,peer_cell (income_group x healthcare_model),12.225
+Low income,Beveridge,23,11.925,4,11.675,peer_cell (income_group x healthcare_model),11.925
+Low income,Beveridge,24,11.025,4,11.875,peer_cell (income_group x healthcare_model),11.025
+Low income,Beveridge,25,12.25,4,12.8,peer_cell (income_group x healthcare_model),12.25
+Low income,Beveridge,26,11.95,4,12.2,peer_cell (income_group x healthcare_model),11.95
+Low income,Beveridge,27,12.15,4,11.8,peer_cell (income_group x healthcare_model),12.15
+Low income,Beveridge,28,11.0,4,11.5,peer_cell (income_group x healthcare_model),11.0
+Low income,National Health Insurance,1,12.35,4,11.9,peer_cell (income_group x healthcare_model),12.35
+Low income,National Health Insurance,2,12.925,4,12.95,peer_cell (income_group x healthcare_model),12.925
+Low income,National Health Insurance,3,12.45,4,12.0,peer_cell (income_group x healthcare_model),12.45
+Low income,National Health Insurance,4,13.7,4,12.025,peer_cell (income_group x healthcare_model),13.7
+Low income,National Health Insurance,5,12.4,4,12.025,peer_cell (income_group x healthcare_model),12.4
+Low income,National Health Insurance,6,11.725,4,11.65,peer_cell (income_group x healthcare_model),11.725
+Low income,National Health Insurance,7,11.25,4,12.425,peer_cell (income_group x healthcare_model),11.25
+Low income,National Health Insurance,8,12.05,4,12.05,peer_cell (income_group x healthcare_model),12.05
+Low income,National Health Insurance,9,12.9,4,12.675,peer_cell (income_group x healthcare_model),12.9
+Low income,National Health Insurance,10,13.375,4,12.15,peer_cell (income_group x healthcare_model),13.375
+Low income,National Health Insurance,11,12.95,4,11.625,peer_cell (income_group x healthcare_model),12.95
+Low income,National Health Insurance,12,11.5,4,12.0,peer_cell (income_group x healthcare_model),11.5
+Low income,National Health Insurance,13,11.975,4,11.475,peer_cell (income_group x healthcare_model),11.975
+Low income,National Health Insurance,14,13.125,4,11.4,peer_cell (income_group x healthcare_model),13.125
+Low income,National Health Insurance,15,11.35,4,11.7,peer_cell (income_group x healthcare_model),11.35
+Low income,National Health Insurance,16,11.35,4,11.5,peer_cell (income_group x healthcare_model),11.35
+Low income,National Health Insurance,17,12.075,4,11.45,peer_cell (income_group x healthcare_model),12.075
+Low income,National Health Insurance,18,11.2,4,11.775,peer_cell (income_group x healthcare_model),11.2
+Low income,National Health Insurance,19,12.85,4,11.875,peer_cell (income_group x healthcare_model),12.85
+Low income,National Health Insurance,20,12.75,4,12.05,peer_cell (income_group x healthcare_model),12.75
+Low income,National Health Insurance,21,11.35,4,11.25,peer_cell (income_group x healthcare_model),11.35
+Low income,National Health Insurance,22,12.925,4,12.275,peer_cell (income_group x healthcare_model),12.925
+Low income,National Health Insurance,23,11.75,4,11.675,peer_cell (income_group x healthcare_model),11.75
+Low income,National Health Insurance,24,11.975,4,11.875,peer_cell (income_group x healthcare_model),11.975
+Low income,National Health Insurance,25,13.725,4,12.8,peer_cell (income_group x healthcare_model),13.725
+Low income,National Health Insurance,26,12.85,4,12.2,peer_cell (income_group x healthcare_model),12.85
+Low income,National Health Insurance,27,12.4,4,11.8,peer_cell (income_group x healthcare_model),12.4
+Low income,National Health Insurance,28,11.5,4,11.5,peer_cell (income_group x healthcare_model),11.5
+Low income,Out-of-Pocket Led,1,11.875,8,11.9,peer_cell (income_group x healthcare_model),11.875
+Low income,Out-of-Pocket Led,2,13.325,8,12.95,peer_cell (income_group x healthcare_model),13.325
+Low income,Out-of-Pocket Led,3,12.0,8,12.0,peer_cell (income_group x healthcare_model),12.0
+Low income,Out-of-Pocket Led,4,11.975,8,12.025,peer_cell (income_group x healthcare_model),11.975
+Low income,Out-of-Pocket Led,5,11.8,8,12.025,peer_cell (income_group x healthcare_model),11.8
+Low income,Out-of-Pocket Led,6,12.325,8,11.65,peer_cell (income_group x healthcare_model),12.325
+Low income,Out-of-Pocket Led,7,12.675,8,12.425,peer_cell (income_group x healthcare_model),12.675
+Low income,Out-of-Pocket Led,8,12.625,8,12.05,peer_cell (income_group x healthcare_model),12.625
+Low income,Out-of-Pocket Led,9,12.725,8,12.675,peer_cell (income_group x healthcare_model),12.725
+Low income,Out-of-Pocket Led,10,11.575,8,12.15,peer_cell (income_group x healthcare_model),11.575
+Low income,Out-of-Pocket Led,11,11.325,8,11.625,peer_cell (income_group x healthcare_model),11.325
+Low income,Out-of-Pocket Led,12,12.0,8,12.0,peer_cell (income_group x healthcare_model),12.0
+Low income,Out-of-Pocket Led,13,11.7,8,11.475,peer_cell (income_group x healthcare_model),11.7
+Low income,Out-of-Pocket Led,14,11.0,8,11.4,peer_cell (income_group x healthcare_model),11.0
+Low income,Out-of-Pocket Led,15,12.025,8,11.7,peer_cell (income_group x healthcare_model),12.025
+Low income,Out-of-Pocket Led,16,12.225,8,11.5,peer_cell (income_group x healthcare_model),12.225
+Low income,Out-of-Pocket Led,17,10.975,8,11.45,peer_cell (income_group x healthcare_model),10.975
+Low income,Out-of-Pocket Led,18,12.1,8,11.775,peer_cell (income_group x healthcare_model),12.1
+Low income,Out-of-Pocket Led,19,11.625,8,11.875,peer_cell (income_group x healthcare_model),11.625
+Low income,Out-of-Pocket Led,20,11.15,8,12.05,peer_cell (income_group x healthcare_model),11.15
+Low income,Out-of-Pocket Led,21,11.225,8,11.25,peer_cell (income_group x healthcare_model),11.225
+Low income,Out-of-Pocket Led,22,11.725,8,12.275,peer_cell (income_group x healthcare_model),11.725
+Low income,Out-of-Pocket Led,23,11.625,8,11.675,peer_cell (income_group x healthcare_model),11.625
+Low income,Out-of-Pocket Led,24,12.475,8,11.875,peer_cell (income_group x healthcare_model),12.475
+Low income,Out-of-Pocket Led,25,12.875,8,12.8,peer_cell (income_group x healthcare_model),12.875
+Low income,Out-of-Pocket Led,26,12.2,8,12.2,peer_cell (income_group x healthcare_model),12.2
+Low income,Out-of-Pocket Led,27,11.675,8,11.8,peer_cell (income_group x healthcare_model),11.675
+Low income,Out-of-Pocket Led,28,11.875,8,11.5,peer_cell (income_group x healthcare_model),11.875
+Lower middle income,National Health Insurance,1,11.5,4,12.25,peer_cell (income_group x healthcare_model),11.5
+Lower middle income,National Health Insurance,2,12.25,4,12.175,peer_cell (income_group x healthcare_model),12.25
+Lower middle income,National Health Insurance,3,11.775,4,11.775,peer_cell (income_group x healthcare_model),11.775
+Lower middle income,National Health Insurance,4,13.35,4,13.125,peer_cell (income_group x healthcare_model),13.35
+Lower middle income,National Health Insurance,5,13.65,4,12.225,peer_cell (income_group x healthcare_model),13.65
+Lower middle income,National Health Insurance,6,11.6,4,11.85,peer_cell (income_group x healthcare_model),11.6
+Lower middle income,National Health Insurance,7,12.425,4,12.15,peer_cell (income_group x healthcare_model),12.425
+Lower middle income,National Health Insurance,8,11.85,4,12.475,peer_cell (income_group x healthcare_model),11.85
+Lower middle income,National Health Insurance,9,13.25,4,12.35,peer_cell (income_group x healthcare_model),13.25
+Lower middle income,National Health Insurance,10,11.8,4,12.175,peer_cell (income_group x healthcare_model),11.8
+Lower middle income,National Health Insurance,11,13.35,4,11.9,peer_cell (income_group x healthcare_model),13.35
+Lower middle income,National Health Insurance,12,12.9,4,12.375,peer_cell (income_group x healthcare_model),12.9
+Lower middle income,National Health Insurance,13,12.15,4,12.15,peer_cell (income_group x healthcare_model),12.15
+Lower middle income,National Health Insurance,14,13.525,4,13.175,peer_cell (income_group x healthcare_model),13.525
+Lower middle income,National Health Insurance,15,13.275,4,12.375,peer_cell (income_group x healthcare_model),13.275
+Lower middle income,National Health Insurance,16,13.15,4,12.7,peer_cell (income_group x healthcare_model),13.15
+Lower middle income,National Health Insurance,17,12.225,4,12.225,peer_cell (income_group x healthcare_model),12.225
+Lower middle income,National Health Insurance,18,12.7,4,12.75,peer_cell (income_group x healthcare_model),12.7
+Lower middle income,National Health Insurance,19,12.2,4,12.475,peer_cell (income_group x healthcare_model),12.2
+Lower middle income,National Health Insurance,20,11.775,4,12.05,peer_cell (income_group x healthcare_model),11.775
+Lower middle income,National Health Insurance,21,14.35,4,13.1,peer_cell (income_group x healthcare_model),14.35
+Lower middle income,National Health Insurance,22,12.075,4,12.1,peer_cell (income_group x healthcare_model),12.075
+Lower middle income,National Health Insurance,23,13.2,4,12.525,peer_cell (income_group x healthcare_model),13.2
+Lower middle income,National Health Insurance,24,12.375,4,12.0,peer_cell (income_group x healthcare_model),12.375
+Lower middle income,National Health Insurance,25,12.725,4,11.6,peer_cell (income_group x healthcare_model),12.725
+Lower middle income,National Health Insurance,26,11.325,4,11.8,peer_cell (income_group x healthcare_model),11.325
+Lower middle income,National Health Insurance,27,12.475,4,12.55,peer_cell (income_group x healthcare_model),12.475
+Lower middle income,National Health Insurance,28,13.125,4,12.2,peer_cell (income_group x healthcare_model),13.125
+Lower middle income,Out-of-Pocket Led,1,12.6,12,12.25,peer_cell (income_group x healthcare_model),12.6
+Lower middle income,Out-of-Pocket Led,2,12.05,12,12.175,peer_cell (income_group x healthcare_model),12.05
+Lower middle income,Out-of-Pocket Led,3,12.425,12,11.775,peer_cell (income_group x healthcare_model),12.425
+Lower middle income,Out-of-Pocket Led,4,13.1,12,13.125,peer_cell (income_group x healthcare_model),13.1
+Lower middle income,Out-of-Pocket Led,5,11.9,12,12.225,peer_cell (income_group x healthcare_model),11.9
+Lower middle income,Out-of-Pocket Led,6,12.15,12,11.85,peer_cell (income_group x healthcare_model),12.15
+Lower middle income,Out-of-Pocket Led,7,11.9,12,12.15,peer_cell (income_group x healthcare_model),11.9
+Lower middle income,Out-of-Pocket Led,8,12.95,12,12.475,peer_cell (income_group x healthcare_model),12.95
+Lower middle income,Out-of-Pocket Led,9,12.35,12,12.35,peer_cell (income_group x healthcare_model),12.35
+Lower middle income,Out-of-Pocket Led,10,12.9,12,12.175,peer_cell (income_group x healthcare_model),12.9
+Lower middle income,Out-of-Pocket Led,11,11.9,12,11.9,peer_cell (income_group x healthcare_model),11.9
+Lower middle income,Out-of-Pocket Led,12,12.375,12,12.375,peer_cell (income_group x healthcare_model),12.375
+Lower middle income,Out-of-Pocket Led,13,12.775,12,12.15,peer_cell (income_group x healthcare_model),12.775
+Lower middle income,Out-of-Pocket Led,14,13.175,12,13.175,peer_cell (income_group x healthcare_model),13.175
+Lower middle income,Out-of-Pocket Led,15,12.275,12,12.375,peer_cell (income_group x healthcare_model),12.275
+Lower middle income,Out-of-Pocket Led,16,12.625,12,12.7,peer_cell (income_group x healthcare_model),12.625
+Lower middle income,Out-of-Pocket Led,17,12.375,12,12.225,peer_cell (income_group x healthcare_model),12.375
+Lower middle income,Out-of-Pocket Led,18,12.75,12,12.75,peer_cell (income_group x healthcare_model),12.75
+Lower middle income,Out-of-Pocket Led,19,12.475,12,12.475,peer_cell (income_group x healthcare_model),12.475
+Lower middle income,Out-of-Pocket Led,20,12.125,12,12.05,peer_cell (income_group x healthcare_model),12.125
+Lower middle income,Out-of-Pocket Led,21,12.475,12,13.1,peer_cell (income_group x healthcare_model),12.475
+Lower middle income,Out-of-Pocket Led,22,12.625,12,12.1,peer_cell (income_group x healthcare_model),12.625
+Lower middle income,Out-of-Pocket Led,23,11.925,12,12.525,peer_cell (income_group x healthcare_model),11.925
+Lower middle income,Out-of-Pocket Led,24,11.95,12,12.0,peer_cell (income_group x healthcare_model),11.95
+Lower middle income,Out-of-Pocket Led,25,11.6,12,11.6,peer_cell (income_group x healthcare_model),11.6
+Lower middle income,Out-of-Pocket Led,26,12.575,12,11.8,peer_cell (income_group x healthcare_model),12.575
+Lower middle income,Out-of-Pocket Led,27,12.775,12,12.55,peer_cell (income_group x healthcare_model),12.775
+Lower middle income,Out-of-Pocket Led,28,12.2,12,12.2,peer_cell (income_group x healthcare_model),12.2
+Upper middle income,Beveridge,1,11.775,8,11.825,peer_cell (income_group x healthcare_model),11.775
+Upper middle income,Beveridge,2,11.525,8,11.55,peer_cell (income_group x healthcare_model),11.525
+Upper middle income,Beveridge,3,11.6,8,11.425,peer_cell (income_group x healthcare_model),11.6
+Upper middle income,Beveridge,4,10.975,8,11.725,peer_cell (income_group x healthcare_model),10.975
+Upper middle income,Beveridge,5,11.15,8,11.45,peer_cell (income_group x healthcare_model),11.15
+Upper middle income,Beveridge,6,10.675,8,11.35,peer_cell (income_group x healthcare_model),10.675
+Upper middle income,Beveridge,7,10.275,8,10.7,peer_cell (income_group x healthcare_model),10.275
+Upper middle income,Beveridge,8,11.725,8,11.675,peer_cell (income_group x healthcare_model),11.725
+Upper middle income,Beveridge,9,10.825,8,11.475,peer_cell (income_group x healthcare_model),10.825
+Upper middle income,Beveridge,10,10.825,8,11.475,peer_cell (income_group x healthcare_model),10.825
+Upper middle income,Beveridge,11,10.95,8,10.975,peer_cell (income_group x healthcare_model),10.95
+Upper middle income,Beveridge,12,11.8,8,12.1,peer_cell (income_group x healthcare_model),11.8
+Upper middle income,Beveridge,13,11.175,8,11.425,peer_cell (income_group x healthcare_model),11.175
+Upper middle income,Beveridge,14,11.275,8,11.325,peer_cell (income_group x healthcare_model),11.275
+Upper middle income,Beveridge,15,12.075,8,11.825,peer_cell (income_group x healthcare_model),12.075
+Upper middle income,Beveridge,16,11.4,8,11.675,peer_cell (income_group x healthcare_model),11.4
+Upper middle income,Beveridge,17,12.25,8,12.375,peer_cell (income_group x healthcare_model),12.25
+Upper middle income,Beveridge,18,11.3,8,10.95,peer_cell (income_group x healthcare_model),11.3
+Upper middle income,Beveridge,19,11.225,8,11.925,peer_cell (income_group x healthcare_model),11.225
+Upper middle income,Beveridge,20,11.5,8,11.575,peer_cell (income_group x healthcare_model),11.5
+Upper middle income,Beveridge,21,11.05,8,11.15,peer_cell (income_group x healthcare_model),11.05
+Upper middle income,Beveridge,22,11.3,8,11.625,peer_cell (income_group x healthcare_model),11.3
+Upper middle income,Beveridge,23,11.15,8,11.2,peer_cell (income_group x healthcare_model),11.15
+Upper middle income,Beveridge,24,10.6,8,10.975,peer_cell (income_group x healthcare_model),10.6
+Upper middle income,Beveridge,25,11.275,8,11.475,peer_cell (income_group x healthcare_model),11.275
+Upper middle income,Beveridge,26,11.2,8,11.7,peer_cell (income_group x healthcare_model),11.2
+Upper middle income,Beveridge,27,12.025,8,11.95,peer_cell (income_group x healthcare_model),12.025
+Upper middle income,Beveridge,28,11.2,8,11.35,peer_cell (income_group x healthcare_model),11.2
+Upper middle income,Bismarck,1,11.475,8,11.825,peer_cell (income_group x healthcare_model),11.475
+Upper middle income,Bismarck,2,11.35,8,11.55,peer_cell (income_group x healthcare_model),11.35
+Upper middle income,Bismarck,3,10.425,8,11.425,peer_cell (income_group x healthcare_model),10.425
+Upper middle income,Bismarck,4,11.875,8,11.725,peer_cell (income_group x healthcare_model),11.875
+Upper middle income,Bismarck,5,11.125,8,11.45,peer_cell (income_group x healthcare_model),11.125
+Upper middle income,Bismarck,6,11.5,8,11.35,peer_cell (income_group x healthcare_model),11.5
+Upper middle income,Bismarck,7,10.725,8,10.7,peer_cell (income_group x healthcare_model),10.725
+Upper middle income,Bismarck,8,11.55,8,11.675,peer_cell (income_group x healthcare_model),11.55
+Upper middle income,Bismarck,9,11.425,8,11.475,peer_cell (income_group x healthcare_model),11.425
+Upper middle income,Bismarck,10,11.475,8,11.475,peer_cell (income_group x healthcare_model),11.475
+Upper middle income,Bismarck,11,10.65,8,10.975,peer_cell (income_group x healthcare_model),10.65
+Upper middle income,Bismarck,12,11.875,8,12.1,peer_cell (income_group x healthcare_model),11.875
+Upper middle income,Bismarck,13,11.425,8,11.425,peer_cell (income_group x healthcare_model),11.425
+Upper middle income,Bismarck,14,10.7,8,11.325,peer_cell (income_group x healthcare_model),10.7
+Upper middle income,Bismarck,15,11.1,8,11.825,peer_cell (income_group x healthcare_model),11.1
+Upper middle income,Bismarck,16,11.675,8,11.675,peer_cell (income_group x healthcare_model),11.675
+Upper middle income,Bismarck,17,12.075,8,12.375,peer_cell (income_group x healthcare_model),12.075
+Upper middle income,Bismarck,18,10.65,8,10.95,peer_cell (income_group x healthcare_model),10.65
+Upper middle income,Bismarck,19,11.7,8,11.925,peer_cell (income_group x healthcare_model),11.7
+Upper middle income,Bismarck,20,11.35,8,11.575,peer_cell (income_group x healthcare_model),11.35
+Upper middle income,Bismarck,21,10.9,8,11.15,peer_cell (income_group x healthcare_model),10.9
+Upper middle income,Bismarck,22,11.725,8,11.625,peer_cell (income_group x healthcare_model),11.725
+Upper middle income,Bismarck,23,11.25,8,11.2,peer_cell (income_group x healthcare_model),11.25
+Upper middle income,Bismarck,24,10.9,8,10.975,peer_cell (income_group x healthcare_model),10.9
+Upper middle income,Bismarck,25,11.325,8,11.475,peer_cell (income_group x healthcare_model),11.325
+Upper middle income,Bismarck,26,11.7,8,11.7,peer_cell (income_group x healthcare_model),11.7
+Upper middle income,Bismarck,27,10.85,8,11.95,peer_cell (income_group x healthcare_model),10.85
+Upper middle income,Bismarck,28,11.6,8,11.35,peer_cell (income_group x healthcare_model),11.6
+Upper middle income,National Health Insurance,1,15.125,4,11.825,peer_cell (income_group x healthcare_model),15.125
+Upper middle income,National Health Insurance,2,15.325,4,11.55,peer_cell (income_group x healthcare_model),15.325
+Upper middle income,National Health Insurance,3,15.575,4,11.425,peer_cell (income_group x healthcare_model),15.575
+Upper middle income,National Health Insurance,4,15.15,4,11.725,peer_cell (income_group x healthcare_model),15.15
+Upper middle income,National Health Insurance,5,15.525,4,11.45,peer_cell (income_group x healthcare_model),15.525
+Upper middle income,National Health Insurance,6,15.325,4,11.35,peer_cell (income_group x healthcare_model),15.325
+Upper middle income,National Health Insurance,7,14.775,4,10.7,peer_cell (income_group x healthcare_model),14.775
+Upper middle income,National Health Insurance,8,14.175,4,11.675,peer_cell (income_group x healthcare_model),14.175
+Upper middle income,National Health Insurance,9,14.75,4,11.475,peer_cell (income_group x healthcare_model),14.75
+Upper middle income,National Health Insurance,10,13.6,4,11.475,peer_cell (income_group x healthcare_model),13.6
+Upper middle income,National Health Insurance,11,13.9,4,10.975,peer_cell (income_group x healthcare_model),13.9
+Upper middle income,National Health Insurance,12,15.525,4,12.1,peer_cell (income_group x healthcare_model),15.525
+Upper middle income,National Health Insurance,13,15.55,4,11.425,peer_cell (income_group x healthcare_model),15.55
+Upper middle income,National Health Insurance,14,15.375,4,11.325,peer_cell (income_group x healthcare_model),15.375
+Upper middle income,National Health Insurance,15,14.2,4,11.825,peer_cell (income_group x healthcare_model),14.2
+Upper middle income,National Health Insurance,16,12.6,4,11.675,peer_cell (income_group x healthcare_model),12.6
+Upper middle income,National Health Insurance,17,15.15,4,12.375,peer_cell (income_group x healthcare_model),15.15
+Upper middle income,National Health Insurance,18,13.775,4,10.95,peer_cell (income_group x healthcare_model),13.775
+Upper middle income,National Health Insurance,19,15.0,4,11.925,peer_cell (income_group x healthcare_model),15.0
+Upper middle income,National Health Insurance,20,15.725,4,11.575,peer_cell (income_group x healthcare_model),15.725
+Upper middle income,National Health Insurance,21,15.875,4,11.15,peer_cell (income_group x healthcare_model),15.875
+Upper middle income,National Health Insurance,22,14.2,4,11.625,peer_cell (income_group x healthcare_model),14.2
+Upper middle income,National Health Insurance,23,15.05,4,11.2,peer_cell (income_group x healthcare_model),15.05
+Upper middle income,National Health Insurance,24,15.5,4,10.975,peer_cell (income_group x healthcare_model),15.5
+Upper middle income,National Health Insurance,25,15.275,4,11.475,peer_cell (income_group x healthcare_model),15.275
+Upper middle income,National Health Insurance,26,14.725,4,11.7,peer_cell (income_group x healthcare_model),14.725
+Upper middle income,National Health Insurance,27,14.625,4,11.95,peer_cell (income_group x healthcare_model),14.625
+Upper middle income,National Health Insurance,28,13.725,4,11.35,peer_cell (income_group x healthcare_model),13.725

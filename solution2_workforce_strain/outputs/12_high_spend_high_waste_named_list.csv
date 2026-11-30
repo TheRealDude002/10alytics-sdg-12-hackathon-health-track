@@ -1,0 +1,1059 @@
+system_id,system_name,system_code,country_name,year,income_group,healthcare_model,waste_axis,benchmark
+129,Australia Region 01,AUS-R01,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+130,Australia Region 02,AUS-R02,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+131,Australia Region 03,AUS-R03,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+131,Australia Region 03,AUS-R03,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+131,Australia Region 03,AUS-R03,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+131,Australia Region 03,AUS-R03,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+131,Australia Region 03,AUS-R03,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+132,Australia Region 04,AUS-R04,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+133,Australia Region 05,AUS-R05,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+134,Australia Region 06,AUS-R06,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+134,Australia Region 06,AUS-R06,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+134,Australia Region 06,AUS-R06,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+134,Australia Region 06,AUS-R06,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+135,Australia Region 07,AUS-R07,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2019,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2020,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2021,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2022,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2023,High income,National Health Insurance,ed_4hr,income_median
+136,Australia Region 08,AUS-R08,Australia,2024,High income,National Health Insurance,ed_4hr,income_median
+45,Austria Region 01,AUT-R01,Austria,2021,High income,Bismarck,ed_4hr,income_median
+45,Austria Region 01,AUT-R01,Austria,2022,High income,Bismarck,ed_4hr,income_median
+45,Austria Region 01,AUT-R01,Austria,2023,High income,Bismarck,ed_4hr,income_median
+45,Austria Region 01,AUT-R01,Austria,2024,High income,Bismarck,ed_4hr,income_median
+46,Austria Region 02,AUT-R02,Austria,2021,High income,Bismarck,ed_4hr,income_median
+46,Austria Region 02,AUT-R02,Austria,2022,High income,Bismarck,ed_4hr,income_median
+46,Austria Region 02,AUT-R02,Austria,2023,High income,Bismarck,ed_4hr,income_median
+46,Austria Region 02,AUT-R02,Austria,2024,High income,Bismarck,ed_4hr,income_median
+47,Austria Region 03,AUT-R03,Austria,2022,High income,Bismarck,ed_4hr,income_median
+47,Austria Region 03,AUT-R03,Austria,2023,High income,Bismarck,ed_4hr,income_median
+47,Austria Region 03,AUT-R03,Austria,2024,High income,Bismarck,ed_4hr,income_median
+48,Austria Region 04,AUT-R04,Austria,2023,High income,Bismarck,ed_4hr,income_median
+48,Austria Region 04,AUT-R04,Austria,2024,High income,Bismarck,ed_4hr,income_median
+49,Austria Region 05,AUT-R05,Austria,2021,High income,Bismarck,ed_4hr,income_median
+49,Austria Region 05,AUT-R05,Austria,2022,High income,Bismarck,ed_4hr,income_median
+49,Austria Region 05,AUT-R05,Austria,2023,High income,Bismarck,ed_4hr,income_median
+49,Austria Region 05,AUT-R05,Austria,2024,High income,Bismarck,ed_4hr,income_median
+50,Austria Region 06,AUT-R06,Austria,2021,High income,Bismarck,ed_4hr,income_median
+50,Austria Region 06,AUT-R06,Austria,2022,High income,Bismarck,ed_4hr,income_median
+50,Austria Region 06,AUT-R06,Austria,2023,High income,Bismarck,ed_4hr,income_median
+50,Austria Region 06,AUT-R06,Austria,2024,High income,Bismarck,ed_4hr,income_median
+51,Austria Region 07,AUT-R07,Austria,2021,High income,Bismarck,ed_4hr,income_median
+51,Austria Region 07,AUT-R07,Austria,2022,High income,Bismarck,ed_4hr,income_median
+51,Austria Region 07,AUT-R07,Austria,2023,High income,Bismarck,ed_4hr,income_median
+51,Austria Region 07,AUT-R07,Austria,2024,High income,Bismarck,ed_4hr,income_median
+52,Austria Region 08,AUT-R08,Austria,2021,High income,Bismarck,ed_4hr,income_median
+52,Austria Region 08,AUT-R08,Austria,2022,High income,Bismarck,ed_4hr,income_median
+52,Austria Region 08,AUT-R08,Austria,2023,High income,Bismarck,ed_4hr,income_median
+52,Austria Region 08,AUT-R08,Austria,2024,High income,Bismarck,ed_4hr,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2021,Upper middle income,Beveridge,ed_4hr,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2022,Upper middle income,Beveridge,ed_4hr,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2023,Upper middle income,Beveridge,ed_4hr,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2024,Upper middle income,Beveridge,ed_4hr,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2021,Upper middle income,Beveridge,ed_4hr,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2022,Upper middle income,Beveridge,ed_4hr,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2023,Upper middle income,Beveridge,ed_4hr,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2024,Upper middle income,Beveridge,ed_4hr,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2020,Upper middle income,Beveridge,ed_4hr,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2021,Upper middle income,Beveridge,ed_4hr,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2022,Upper middle income,Beveridge,ed_4hr,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2023,Upper middle income,Beveridge,ed_4hr,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2024,Upper middle income,Beveridge,ed_4hr,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2020,Upper middle income,Beveridge,ed_4hr,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2021,Upper middle income,Beveridge,ed_4hr,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2022,Upper middle income,Beveridge,ed_4hr,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2023,Upper middle income,Beveridge,ed_4hr,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2024,Upper middle income,Beveridge,ed_4hr,income_median
+121,Canada Region 01,CAN-R01,Canada,2022,High income,National Health Insurance,ed_4hr,income_median
+122,Canada Region 02,CAN-R02,Canada,2022,High income,National Health Insurance,ed_4hr,income_median
+122,Canada Region 02,CAN-R02,Canada,2023,High income,National Health Insurance,ed_4hr,income_median
+124,Canada Region 04,CAN-R04,Canada,2022,High income,National Health Insurance,ed_4hr,income_median
+124,Canada Region 04,CAN-R04,Canada,2023,High income,National Health Insurance,ed_4hr,income_median
+125,Canada Region 05,CAN-R05,Canada,2023,High income,National Health Insurance,ed_4hr,income_median
+127,Canada Region 07,CAN-R07,Canada,2022,High income,National Health Insurance,ed_4hr,income_median
+128,Canada Region 08,CAN-R08,Canada,2022,High income,National Health Insurance,ed_4hr,income_median
+173,China Region 01,CHN-R01,China,2022,Upper middle income,National Health Insurance,ed_4hr,income_median
+173,China Region 01,CHN-R01,China,2023,Upper middle income,National Health Insurance,ed_4hr,income_median
+173,China Region 01,CHN-R01,China,2024,Upper middle income,National Health Insurance,ed_4hr,income_median
+175,China Region 03,CHN-R03,China,2022,Upper middle income,National Health Insurance,ed_4hr,income_median
+175,China Region 03,CHN-R03,China,2023,Upper middle income,National Health Insurance,ed_4hr,income_median
+175,China Region 03,CHN-R03,China,2024,Upper middle income,National Health Insurance,ed_4hr,income_median
+176,China Region 04,CHN-R04,China,2024,Upper middle income,National Health Insurance,ed_4hr,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2021,High income,Beveridge,ed_4hr,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2024,High income,Beveridge,ed_4hr,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2021,High income,Beveridge,ed_4hr,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2024,High income,Beveridge,ed_4hr,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2021,High income,Beveridge,ed_4hr,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2024,High income,Beveridge,ed_4hr,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2024,High income,Beveridge,ed_4hr,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2021,High income,Beveridge,ed_4hr,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2022,High income,Beveridge,ed_4hr,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2023,High income,Beveridge,ed_4hr,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2024,High income,Beveridge,ed_4hr,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2021,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2022,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2023,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2024,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2021,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2022,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2023,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2024,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2021,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2022,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2023,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2024,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2021,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2022,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2023,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2024,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+21,France Region 01,FRA-R01,France,2023,High income,Bismarck,ed_4hr,income_median
+21,France Region 01,FRA-R01,France,2024,High income,Bismarck,ed_4hr,income_median
+22,France Region 02,FRA-R02,France,2024,High income,Bismarck,ed_4hr,income_median
+25,France Region 05,FRA-R05,France,2023,High income,Bismarck,ed_4hr,income_median
+29,Germany Region 01,DEU-R01,Germany,2022,High income,Bismarck,ed_4hr,income_median
+29,Germany Region 01,DEU-R01,Germany,2023,High income,Bismarck,ed_4hr,income_median
+30,Germany Region 02,DEU-R02,Germany,2021,High income,Bismarck,ed_4hr,income_median
+30,Germany Region 02,DEU-R02,Germany,2022,High income,Bismarck,ed_4hr,income_median
+30,Germany Region 02,DEU-R02,Germany,2023,High income,Bismarck,ed_4hr,income_median
+30,Germany Region 02,DEU-R02,Germany,2024,High income,Bismarck,ed_4hr,income_median
+31,Germany Region 03,DEU-R03,Germany,2021,High income,Bismarck,ed_4hr,income_median
+31,Germany Region 03,DEU-R03,Germany,2022,High income,Bismarck,ed_4hr,income_median
+31,Germany Region 03,DEU-R03,Germany,2023,High income,Bismarck,ed_4hr,income_median
+32,Germany Region 04,DEU-R04,Germany,2022,High income,Bismarck,ed_4hr,income_median
+32,Germany Region 04,DEU-R04,Germany,2023,High income,Bismarck,ed_4hr,income_median
+33,Germany Region 05,DEU-R05,Germany,2022,High income,Bismarck,ed_4hr,income_median
+33,Germany Region 05,DEU-R05,Germany,2023,High income,Bismarck,ed_4hr,income_median
+34,Germany Region 06,DEU-R06,Germany,2022,High income,Bismarck,ed_4hr,income_median
+34,Germany Region 06,DEU-R06,Germany,2023,High income,Bismarck,ed_4hr,income_median
+35,Germany Region 07,DEU-R07,Germany,2022,High income,Bismarck,ed_4hr,income_median
+35,Germany Region 07,DEU-R07,Germany,2023,High income,Bismarck,ed_4hr,income_median
+36,Germany Region 08,DEU-R08,Germany,2021,High income,Bismarck,ed_4hr,income_median
+36,Germany Region 08,DEU-R08,Germany,2022,High income,Bismarck,ed_4hr,income_median
+36,Germany Region 08,DEU-R08,Germany,2023,High income,Bismarck,ed_4hr,income_median
+36,Germany Region 08,DEU-R08,Germany,2024,High income,Bismarck,ed_4hr,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2021,High income,Beveridge,ed_4hr,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2021,High income,Beveridge,ed_4hr,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2021,High income,Beveridge,ed_4hr,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2021,High income,Beveridge,ed_4hr,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2021,High income,Beveridge,ed_4hr,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2022,High income,Beveridge,ed_4hr,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2023,High income,Beveridge,ed_4hr,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2024,High income,Beveridge,ed_4hr,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2019,Lower middle income,National Health Insurance,ed_4hr,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2021,Lower middle income,National Health Insurance,ed_4hr,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2022,Lower middle income,National Health Insurance,ed_4hr,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2023,Lower middle income,National Health Insurance,ed_4hr,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2024,Lower middle income,National Health Insurance,ed_4hr,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2021,Lower middle income,National Health Insurance,ed_4hr,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2022,Lower middle income,National Health Insurance,ed_4hr,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2023,Lower middle income,National Health Insurance,ed_4hr,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2024,Lower middle income,National Health Insurance,ed_4hr,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2022,Lower middle income,National Health Insurance,ed_4hr,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2021,Low income,Beveridge,ed_4hr,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2022,Low income,Beveridge,ed_4hr,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2023,Low income,Beveridge,ed_4hr,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2024,Low income,Beveridge,ed_4hr,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2021,Low income,Beveridge,ed_4hr,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2022,Low income,Beveridge,ed_4hr,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2023,Low income,Beveridge,ed_4hr,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2024,Low income,Beveridge,ed_4hr,income_median
+207,Malawi Region 03,MWI-R03,Malawi,2022,Low income,Beveridge,ed_4hr,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2021,Low income,Beveridge,ed_4hr,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2022,Low income,Beveridge,ed_4hr,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2023,Low income,Beveridge,ed_4hr,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2024,Low income,Beveridge,ed_4hr,income_median
+165,Mexico Region 01,MEX-R01,Mexico,2021,Upper middle income,Bismarck,ed_4hr,income_median
+165,Mexico Region 01,MEX-R01,Mexico,2022,Upper middle income,Bismarck,ed_4hr,income_median
+165,Mexico Region 01,MEX-R01,Mexico,2023,Upper middle income,Bismarck,ed_4hr,income_median
+165,Mexico Region 01,MEX-R01,Mexico,2024,Upper middle income,Bismarck,ed_4hr,income_median
+166,Mexico Region 02,MEX-R02,Mexico,2022,Upper middle income,Bismarck,ed_4hr,income_median
+166,Mexico Region 02,MEX-R02,Mexico,2023,Upper middle income,Bismarck,ed_4hr,income_median
+166,Mexico Region 02,MEX-R02,Mexico,2024,Upper middle income,Bismarck,ed_4hr,income_median
+167,Mexico Region 03,MEX-R03,Mexico,2022,Upper middle income,Bismarck,ed_4hr,income_median
+167,Mexico Region 03,MEX-R03,Mexico,2023,Upper middle income,Bismarck,ed_4hr,income_median
+167,Mexico Region 03,MEX-R03,Mexico,2024,Upper middle income,Bismarck,ed_4hr,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2022,Upper middle income,Bismarck,ed_4hr,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2023,Upper middle income,Bismarck,ed_4hr,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2024,Upper middle income,Bismarck,ed_4hr,income_median
+37,Netherlands Region 01,NLD-R01,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+37,Netherlands Region 01,NLD-R01,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2021,High income,Bismarck,ed_4hr,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2021,High income,Bismarck,ed_4hr,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2021,High income,Bismarck,ed_4hr,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2024,High income,Bismarck,ed_4hr,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2021,High income,Bismarck,ed_4hr,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2022,High income,Bismarck,ed_4hr,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2023,High income,Bismarck,ed_4hr,income_median
+188,Nigeria Region 04,NGA-R04,Nigeria,2024,Lower middle income,Out-of-Pocket Led,ed_4hr,income_median
+69,Norway Region 01,NOR-R01,Norway,2022,High income,Beveridge,ed_4hr,income_median
+69,Norway Region 01,NOR-R01,Norway,2023,High income,Beveridge,ed_4hr,income_median
+70,Norway Region 02,NOR-R02,Norway,2022,High income,Beveridge,ed_4hr,income_median
+70,Norway Region 02,NOR-R02,Norway,2023,High income,Beveridge,ed_4hr,income_median
+71,Norway Region 03,NOR-R03,Norway,2022,High income,Beveridge,ed_4hr,income_median
+71,Norway Region 03,NOR-R03,Norway,2023,High income,Beveridge,ed_4hr,income_median
+72,Norway Region 04,NOR-R04,Norway,2021,High income,Beveridge,ed_4hr,income_median
+72,Norway Region 04,NOR-R04,Norway,2022,High income,Beveridge,ed_4hr,income_median
+72,Norway Region 04,NOR-R04,Norway,2023,High income,Beveridge,ed_4hr,income_median
+72,Norway Region 04,NOR-R04,Norway,2024,High income,Beveridge,ed_4hr,income_median
+73,Norway Region 05,NOR-R05,Norway,2022,High income,Beveridge,ed_4hr,income_median
+74,Norway Region 06,NOR-R06,Norway,2022,High income,Beveridge,ed_4hr,income_median
+75,Norway Region 07,NOR-R07,Norway,2021,High income,Beveridge,ed_4hr,income_median
+75,Norway Region 07,NOR-R07,Norway,2022,High income,Beveridge,ed_4hr,income_median
+75,Norway Region 07,NOR-R07,Norway,2023,High income,Beveridge,ed_4hr,income_median
+75,Norway Region 07,NOR-R07,Norway,2024,High income,Beveridge,ed_4hr,income_median
+76,Norway Region 08,NOR-R08,Norway,2021,High income,Beveridge,ed_4hr,income_median
+76,Norway Region 08,NOR-R08,Norway,2022,High income,Beveridge,ed_4hr,income_median
+76,Norway Region 08,NOR-R08,Norway,2023,High income,Beveridge,ed_4hr,income_median
+76,Norway Region 08,NOR-R08,Norway,2024,High income,Beveridge,ed_4hr,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2021,Low income,National Health Insurance,ed_4hr,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2022,Low income,National Health Insurance,ed_4hr,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2023,Low income,National Health Insurance,ed_4hr,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2024,Low income,National Health Insurance,ed_4hr,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2021,Low income,National Health Insurance,ed_4hr,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2022,Low income,National Health Insurance,ed_4hr,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2023,Low income,National Health Insurance,ed_4hr,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2024,Low income,National Health Insurance,ed_4hr,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2021,Low income,National Health Insurance,ed_4hr,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2022,Low income,National Health Insurance,ed_4hr,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2023,Low income,National Health Insurance,ed_4hr,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2024,Low income,National Health Insurance,ed_4hr,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2021,Low income,National Health Insurance,ed_4hr,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2022,Low income,National Health Insurance,ed_4hr,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2023,Low income,National Health Insurance,ed_4hr,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2024,Low income,National Health Insurance,ed_4hr,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2022,Upper middle income,Beveridge,ed_4hr,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2023,Upper middle income,Beveridge,ed_4hr,income_median
+179,South Africa Region 03,ZAF-R03,South Africa,2022,Upper middle income,Beveridge,ed_4hr,income_median
+180,South Africa Region 04,ZAF-R04,South Africa,2022,Upper middle income,Beveridge,ed_4hr,income_median
+180,South Africa Region 04,ZAF-R04,South Africa,2023,Upper middle income,Beveridge,ed_4hr,income_median
+180,South Africa Region 04,ZAF-R04,South Africa,2024,Upper middle income,Beveridge,ed_4hr,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2020,High income,Beveridge,ed_4hr,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2019,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2020,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2019,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2020,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2019,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2020,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2019,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2020,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2021,High income,Beveridge,ed_4hr,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2022,High income,Beveridge,ed_4hr,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2023,High income,Beveridge,ed_4hr,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2024,High income,Beveridge,ed_4hr,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+56,Switzerland Region 04,CHE-R04,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2023,High income,Bismarck,ed_4hr,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2023,High income,Bismarck,ed_4hr,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2021,High income,Bismarck,ed_4hr,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2022,High income,Bismarck,ed_4hr,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2023,High income,Bismarck,ed_4hr,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2024,High income,Bismarck,ed_4hr,income_median
+202,Uganda Region 02,UGA-R02,Uganda,2024,Low income,Out-of-Pocket Led,ed_4hr,income_median
+203,Uganda Region 03,UGA-R03,Uganda,2023,Low income,Out-of-Pocket Led,ed_4hr,income_median
+203,Uganda Region 03,UGA-R03,Uganda,2024,Low income,Out-of-Pocket Led,ed_4hr,income_median
+109,United States Region 01,USA-R01,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+110,United States Region 02,USA-R02,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+110,United States Region 02,USA-R02,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+111,United States Region 03,USA-R03,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+111,United States Region 03,USA-R03,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+111,United States Region 03,USA-R03,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+111,United States Region 03,USA-R03,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+112,United States Region 04,USA-R04,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+112,United States Region 04,USA-R04,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+112,United States Region 04,USA-R04,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+112,United States Region 04,USA-R04,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+113,United States Region 05,USA-R05,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+113,United States Region 05,USA-R05,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+113,United States Region 05,USA-R05,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+113,United States Region 05,USA-R05,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+114,United States Region 06,USA-R06,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+114,United States Region 06,USA-R06,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+114,United States Region 06,USA-R06,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+114,United States Region 06,USA-R06,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+115,United States Region 07,USA-R07,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+115,United States Region 07,USA-R07,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+115,United States Region 07,USA-R07,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+115,United States Region 07,USA-R07,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+116,United States Region 08,USA-R08,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+116,United States Region 08,USA-R08,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+117,United States Region 09,USA-R09,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+117,United States Region 09,USA-R09,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+117,United States Region 09,USA-R09,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+117,United States Region 09,USA-R09,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+118,United States Region 10,USA-R10,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+118,United States Region 10,USA-R10,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+118,United States Region 10,USA-R10,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+118,United States Region 10,USA-R10,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+119,United States Region 11,USA-R11,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+119,United States Region 11,USA-R11,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+119,United States Region 11,USA-R11,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+119,United States Region 11,USA-R11,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+120,United States Region 12,USA-R12,United States,2021,High income,Private Insurance Led,ed_4hr,income_median
+120,United States Region 12,USA-R12,United States,2022,High income,Private Insurance Led,ed_4hr,income_median
+120,United States Region 12,USA-R12,United States,2023,High income,Private Insurance Led,ed_4hr,income_median
+120,United States Region 12,USA-R12,United States,2024,High income,Private Insurance Led,ed_4hr,income_median
+129,Australia Region 01,AUS-R01,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+129,Australia Region 01,AUS-R01,Australia,2023,High income,National Health Insurance,excess_mortality,income_median
+129,Australia Region 01,AUS-R01,Australia,2024,High income,National Health Insurance,excess_mortality,income_median
+130,Australia Region 02,AUS-R02,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+131,Australia Region 03,AUS-R03,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+132,Australia Region 04,AUS-R04,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+133,Australia Region 05,AUS-R05,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+134,Australia Region 06,AUS-R06,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+134,Australia Region 06,AUS-R06,Australia,2023,High income,National Health Insurance,excess_mortality,income_median
+135,Australia Region 07,AUS-R07,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+135,Australia Region 07,AUS-R07,Australia,2024,High income,National Health Insurance,excess_mortality,income_median
+136,Australia Region 08,AUS-R08,Australia,2022,High income,National Health Insurance,excess_mortality,income_median
+45,Austria Region 01,AUT-R01,Austria,2021,High income,Bismarck,excess_mortality,income_median
+45,Austria Region 01,AUT-R01,Austria,2022,High income,Bismarck,excess_mortality,income_median
+45,Austria Region 01,AUT-R01,Austria,2023,High income,Bismarck,excess_mortality,income_median
+46,Austria Region 02,AUT-R02,Austria,2020,High income,Bismarck,excess_mortality,income_median
+46,Austria Region 02,AUT-R02,Austria,2021,High income,Bismarck,excess_mortality,income_median
+46,Austria Region 02,AUT-R02,Austria,2022,High income,Bismarck,excess_mortality,income_median
+46,Austria Region 02,AUT-R02,Austria,2023,High income,Bismarck,excess_mortality,income_median
+47,Austria Region 03,AUT-R03,Austria,2022,High income,Bismarck,excess_mortality,income_median
+47,Austria Region 03,AUT-R03,Austria,2023,High income,Bismarck,excess_mortality,income_median
+48,Austria Region 04,AUT-R04,Austria,2023,High income,Bismarck,excess_mortality,income_median
+49,Austria Region 05,AUT-R05,Austria,2020,High income,Bismarck,excess_mortality,income_median
+49,Austria Region 05,AUT-R05,Austria,2021,High income,Bismarck,excess_mortality,income_median
+49,Austria Region 05,AUT-R05,Austria,2022,High income,Bismarck,excess_mortality,income_median
+49,Austria Region 05,AUT-R05,Austria,2023,High income,Bismarck,excess_mortality,income_median
+50,Austria Region 06,AUT-R06,Austria,2020,High income,Bismarck,excess_mortality,income_median
+50,Austria Region 06,AUT-R06,Austria,2021,High income,Bismarck,excess_mortality,income_median
+50,Austria Region 06,AUT-R06,Austria,2022,High income,Bismarck,excess_mortality,income_median
+50,Austria Region 06,AUT-R06,Austria,2023,High income,Bismarck,excess_mortality,income_median
+51,Austria Region 07,AUT-R07,Austria,2021,High income,Bismarck,excess_mortality,income_median
+51,Austria Region 07,AUT-R07,Austria,2022,High income,Bismarck,excess_mortality,income_median
+51,Austria Region 07,AUT-R07,Austria,2023,High income,Bismarck,excess_mortality,income_median
+52,Austria Region 08,AUT-R08,Austria,2020,High income,Bismarck,excess_mortality,income_median
+52,Austria Region 08,AUT-R08,Austria,2021,High income,Bismarck,excess_mortality,income_median
+52,Austria Region 08,AUT-R08,Austria,2022,High income,Bismarck,excess_mortality,income_median
+52,Austria Region 08,AUT-R08,Austria,2023,High income,Bismarck,excess_mortality,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2020,Upper middle income,Beveridge,excess_mortality,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2021,Upper middle income,Beveridge,excess_mortality,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2022,Upper middle income,Beveridge,excess_mortality,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2020,Upper middle income,Beveridge,excess_mortality,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2021,Upper middle income,Beveridge,excess_mortality,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2022,Upper middle income,Beveridge,excess_mortality,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2020,Upper middle income,Beveridge,excess_mortality,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2021,Upper middle income,Beveridge,excess_mortality,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2022,Upper middle income,Beveridge,excess_mortality,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2020,Upper middle income,Beveridge,excess_mortality,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2021,Upper middle income,Beveridge,excess_mortality,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2022,Upper middle income,Beveridge,excess_mortality,income_median
+121,Canada Region 01,CAN-R01,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+121,Canada Region 01,CAN-R01,Canada,2023,High income,National Health Insurance,excess_mortality,income_median
+122,Canada Region 02,CAN-R02,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+123,Canada Region 03,CAN-R03,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+124,Canada Region 04,CAN-R04,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+124,Canada Region 04,CAN-R04,Canada,2023,High income,National Health Insurance,excess_mortality,income_median
+126,Canada Region 06,CAN-R06,Canada,2021,High income,National Health Insurance,excess_mortality,income_median
+126,Canada Region 06,CAN-R06,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+126,Canada Region 06,CAN-R06,Canada,2023,High income,National Health Insurance,excess_mortality,income_median
+127,Canada Region 07,CAN-R07,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+127,Canada Region 07,CAN-R07,Canada,2023,High income,National Health Insurance,excess_mortality,income_median
+128,Canada Region 08,CAN-R08,Canada,2022,High income,National Health Insurance,excess_mortality,income_median
+128,Canada Region 08,CAN-R08,Canada,2023,High income,National Health Insurance,excess_mortality,income_median
+173,China Region 01,CHN-R01,China,2022,Upper middle income,National Health Insurance,excess_mortality,income_median
+173,China Region 01,CHN-R01,China,2023,Upper middle income,National Health Insurance,excess_mortality,income_median
+175,China Region 03,CHN-R03,China,2022,Upper middle income,National Health Insurance,excess_mortality,income_median
+175,China Region 03,CHN-R03,China,2023,Upper middle income,National Health Insurance,excess_mortality,income_median
+175,China Region 03,CHN-R03,China,2024,Upper middle income,National Health Insurance,excess_mortality,income_median
+176,China Region 04,CHN-R04,China,2024,Upper middle income,National Health Insurance,excess_mortality,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2022,High income,Beveridge,excess_mortality,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2023,High income,Beveridge,excess_mortality,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2020,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2021,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2020,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2021,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2020,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+195,Egypt Region 03,EGY-R03,Egypt,2021,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2020,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2021,Lower middle income,Out-of-Pocket Led,excess_mortality,income_median
+29,Germany Region 01,DEU-R01,Germany,2021,High income,Bismarck,excess_mortality,income_median
+29,Germany Region 01,DEU-R01,Germany,2022,High income,Bismarck,excess_mortality,income_median
+29,Germany Region 01,DEU-R01,Germany,2023,High income,Bismarck,excess_mortality,income_median
+30,Germany Region 02,DEU-R02,Germany,2021,High income,Bismarck,excess_mortality,income_median
+30,Germany Region 02,DEU-R02,Germany,2022,High income,Bismarck,excess_mortality,income_median
+30,Germany Region 02,DEU-R02,Germany,2023,High income,Bismarck,excess_mortality,income_median
+31,Germany Region 03,DEU-R03,Germany,2020,High income,Bismarck,excess_mortality,income_median
+31,Germany Region 03,DEU-R03,Germany,2021,High income,Bismarck,excess_mortality,income_median
+31,Germany Region 03,DEU-R03,Germany,2022,High income,Bismarck,excess_mortality,income_median
+31,Germany Region 03,DEU-R03,Germany,2023,High income,Bismarck,excess_mortality,income_median
+32,Germany Region 04,DEU-R04,Germany,2021,High income,Bismarck,excess_mortality,income_median
+32,Germany Region 04,DEU-R04,Germany,2022,High income,Bismarck,excess_mortality,income_median
+32,Germany Region 04,DEU-R04,Germany,2023,High income,Bismarck,excess_mortality,income_median
+33,Germany Region 05,DEU-R05,Germany,2020,High income,Bismarck,excess_mortality,income_median
+33,Germany Region 05,DEU-R05,Germany,2021,High income,Bismarck,excess_mortality,income_median
+33,Germany Region 05,DEU-R05,Germany,2022,High income,Bismarck,excess_mortality,income_median
+33,Germany Region 05,DEU-R05,Germany,2023,High income,Bismarck,excess_mortality,income_median
+34,Germany Region 06,DEU-R06,Germany,2021,High income,Bismarck,excess_mortality,income_median
+34,Germany Region 06,DEU-R06,Germany,2022,High income,Bismarck,excess_mortality,income_median
+34,Germany Region 06,DEU-R06,Germany,2023,High income,Bismarck,excess_mortality,income_median
+35,Germany Region 07,DEU-R07,Germany,2020,High income,Bismarck,excess_mortality,income_median
+35,Germany Region 07,DEU-R07,Germany,2021,High income,Bismarck,excess_mortality,income_median
+35,Germany Region 07,DEU-R07,Germany,2022,High income,Bismarck,excess_mortality,income_median
+35,Germany Region 07,DEU-R07,Germany,2023,High income,Bismarck,excess_mortality,income_median
+36,Germany Region 08,DEU-R08,Germany,2020,High income,Bismarck,excess_mortality,income_median
+36,Germany Region 08,DEU-R08,Germany,2021,High income,Bismarck,excess_mortality,income_median
+36,Germany Region 08,DEU-R08,Germany,2022,High income,Bismarck,excess_mortality,income_median
+36,Germany Region 08,DEU-R08,Germany,2023,High income,Bismarck,excess_mortality,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2020,High income,Beveridge,excess_mortality,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+13,Ireland Region 01,IRL-R01,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2020,High income,Beveridge,excess_mortality,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2024,High income,Beveridge,excess_mortality,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2020,High income,Beveridge,excess_mortality,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+16,Ireland Region 04,IRL-R04,Ireland,2024,High income,Beveridge,excess_mortality,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+17,Ireland Region 05,IRL-R05,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2020,High income,Beveridge,excess_mortality,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2021,High income,Beveridge,excess_mortality,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2020,High income,Beveridge,excess_mortality,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+19,Ireland Region 07,IRL-R07,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2022,High income,Beveridge,excess_mortality,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2023,High income,Beveridge,excess_mortality,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2020,Lower middle income,National Health Insurance,excess_mortality,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2021,Lower middle income,National Health Insurance,excess_mortality,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2022,Lower middle income,National Health Insurance,excess_mortality,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2023,Lower middle income,National Health Insurance,excess_mortality,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2024,Lower middle income,National Health Insurance,excess_mortality,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2021,Lower middle income,National Health Insurance,excess_mortality,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2022,Lower middle income,National Health Insurance,excess_mortality,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2023,Lower middle income,National Health Insurance,excess_mortality,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2024,Lower middle income,National Health Insurance,excess_mortality,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2020,Lower middle income,National Health Insurance,excess_mortality,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2021,Lower middle income,National Health Insurance,excess_mortality,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2022,Lower middle income,National Health Insurance,excess_mortality,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2023,Lower middle income,National Health Insurance,excess_mortality,income_median
+191,Kenya Region 03,KEN-R03,Kenya,2024,Lower middle income,National Health Insurance,excess_mortality,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2020,Lower middle income,National Health Insurance,excess_mortality,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2021,Lower middle income,National Health Insurance,excess_mortality,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2022,Lower middle income,National Health Insurance,excess_mortality,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2023,Lower middle income,National Health Insurance,excess_mortality,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2024,Lower middle income,National Health Insurance,excess_mortality,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2021,Low income,Beveridge,excess_mortality,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2020,Low income,Beveridge,excess_mortality,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2021,Low income,Beveridge,excess_mortality,income_median
+207,Malawi Region 03,MWI-R03,Malawi,2021,Low income,Beveridge,excess_mortality,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2020,Low income,Beveridge,excess_mortality,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2021,Low income,Beveridge,excess_mortality,income_median
+165,Mexico Region 01,MEX-R01,Mexico,2021,Upper middle income,Bismarck,excess_mortality,income_median
+37,Netherlands Region 01,NLD-R01,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+37,Netherlands Region 01,NLD-R01,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2021,High income,Bismarck,excess_mortality,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+39,Netherlands Region 03,NLD-R03,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2021,High income,Bismarck,excess_mortality,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2021,High income,Bismarck,excess_mortality,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+42,Netherlands Region 06,NLD-R06,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2021,High income,Bismarck,excess_mortality,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2020,High income,Bismarck,excess_mortality,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2021,High income,Bismarck,excess_mortality,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2022,High income,Bismarck,excess_mortality,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2023,High income,Bismarck,excess_mortality,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2024,High income,Bismarck,excess_mortality,income_median
+69,Norway Region 01,NOR-R01,Norway,2022,High income,Beveridge,excess_mortality,income_median
+69,Norway Region 01,NOR-R01,Norway,2023,High income,Beveridge,excess_mortality,income_median
+70,Norway Region 02,NOR-R02,Norway,2022,High income,Beveridge,excess_mortality,income_median
+70,Norway Region 02,NOR-R02,Norway,2023,High income,Beveridge,excess_mortality,income_median
+71,Norway Region 03,NOR-R03,Norway,2022,High income,Beveridge,excess_mortality,income_median
+71,Norway Region 03,NOR-R03,Norway,2023,High income,Beveridge,excess_mortality,income_median
+72,Norway Region 04,NOR-R04,Norway,2022,High income,Beveridge,excess_mortality,income_median
+72,Norway Region 04,NOR-R04,Norway,2023,High income,Beveridge,excess_mortality,income_median
+73,Norway Region 05,NOR-R05,Norway,2022,High income,Beveridge,excess_mortality,income_median
+73,Norway Region 05,NOR-R05,Norway,2023,High income,Beveridge,excess_mortality,income_median
+74,Norway Region 06,NOR-R06,Norway,2022,High income,Beveridge,excess_mortality,income_median
+74,Norway Region 06,NOR-R06,Norway,2023,High income,Beveridge,excess_mortality,income_median
+75,Norway Region 07,NOR-R07,Norway,2022,High income,Beveridge,excess_mortality,income_median
+75,Norway Region 07,NOR-R07,Norway,2023,High income,Beveridge,excess_mortality,income_median
+76,Norway Region 08,NOR-R08,Norway,2022,High income,Beveridge,excess_mortality,income_median
+76,Norway Region 08,NOR-R08,Norway,2023,High income,Beveridge,excess_mortality,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2021,Low income,National Health Insurance,excess_mortality,income_median
+209,Rwanda Region 01,RWA-R01,Rwanda,2022,Low income,National Health Insurance,excess_mortality,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2020,Low income,National Health Insurance,excess_mortality,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2021,Low income,National Health Insurance,excess_mortality,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2022,Low income,National Health Insurance,excess_mortality,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2023,Low income,National Health Insurance,excess_mortality,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2021,Low income,National Health Insurance,excess_mortality,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2020,Low income,National Health Insurance,excess_mortality,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2021,Low income,National Health Insurance,excess_mortality,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2022,Low income,National Health Insurance,excess_mortality,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2023,Low income,National Health Insurance,excess_mortality,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2020,Upper middle income,Beveridge,excess_mortality,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2021,Upper middle income,Beveridge,excess_mortality,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2022,Upper middle income,Beveridge,excess_mortality,income_median
+178,South Africa Region 02,ZAF-R02,South Africa,2023,Upper middle income,Beveridge,excess_mortality,income_median
+179,South Africa Region 03,ZAF-R03,South Africa,2021,Upper middle income,Beveridge,excess_mortality,income_median
+179,South Africa Region 03,ZAF-R03,South Africa,2022,Upper middle income,Beveridge,excess_mortality,income_median
+180,South Africa Region 04,ZAF-R04,South Africa,2021,Upper middle income,Beveridge,excess_mortality,income_median
+180,South Africa Region 04,ZAF-R04,South Africa,2022,Upper middle income,Beveridge,excess_mortality,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+61,Sweden Region 01,SWE-R01,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+62,Sweden Region 02,SWE-R02,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+66,Sweden Region 06,SWE-R06,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+67,Sweden Region 07,SWE-R07,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2020,High income,Beveridge,excess_mortality,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2021,High income,Beveridge,excess_mortality,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2022,High income,Beveridge,excess_mortality,income_median
+68,Sweden Region 08,SWE-R08,Sweden,2023,High income,Beveridge,excess_mortality,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2023,High income,Bismarck,excess_mortality,income_median
+54,Switzerland Region 02,CHE-R02,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+54,Switzerland Region 02,CHE-R02,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+54,Switzerland Region 02,CHE-R02,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2023,High income,Bismarck,excess_mortality,income_median
+56,Switzerland Region 04,CHE-R04,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+56,Switzerland Region 04,CHE-R04,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+56,Switzerland Region 04,CHE-R04,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2023,High income,Bismarck,excess_mortality,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2020,High income,Bismarck,excess_mortality,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2021,High income,Bismarck,excess_mortality,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2022,High income,Bismarck,excess_mortality,income_median
+60,Switzerland Region 08,CHE-R08,Switzerland,2023,High income,Bismarck,excess_mortality,income_median
+202,Uganda Region 02,UGA-R02,Uganda,2024,Low income,Out-of-Pocket Led,excess_mortality,income_median
+203,Uganda Region 03,UGA-R03,Uganda,2023,Low income,Out-of-Pocket Led,excess_mortality,income_median
+203,Uganda Region 03,UGA-R03,Uganda,2024,Low income,Out-of-Pocket Led,excess_mortality,income_median
+109,United States Region 01,USA-R01,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+109,United States Region 01,USA-R01,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+109,United States Region 01,USA-R01,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+110,United States Region 02,USA-R02,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+110,United States Region 02,USA-R02,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+110,United States Region 02,USA-R02,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+111,United States Region 03,USA-R03,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+111,United States Region 03,USA-R03,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+111,United States Region 03,USA-R03,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+112,United States Region 04,USA-R04,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+112,United States Region 04,USA-R04,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+112,United States Region 04,USA-R04,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+113,United States Region 05,USA-R05,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+113,United States Region 05,USA-R05,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+113,United States Region 05,USA-R05,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+114,United States Region 06,USA-R06,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+114,United States Region 06,USA-R06,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+114,United States Region 06,USA-R06,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+115,United States Region 07,USA-R07,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+115,United States Region 07,USA-R07,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+115,United States Region 07,USA-R07,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+116,United States Region 08,USA-R08,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+116,United States Region 08,USA-R08,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+116,United States Region 08,USA-R08,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+116,United States Region 08,USA-R08,United States,2024,High income,Private Insurance Led,excess_mortality,income_median
+117,United States Region 09,USA-R09,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+117,United States Region 09,USA-R09,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+117,United States Region 09,USA-R09,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+118,United States Region 10,USA-R10,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+118,United States Region 10,USA-R10,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+118,United States Region 10,USA-R10,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+119,United States Region 11,USA-R11,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+119,United States Region 11,USA-R11,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+119,United States Region 11,USA-R11,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+120,United States Region 12,USA-R12,United States,2020,High income,Private Insurance Led,excess_mortality,income_median
+120,United States Region 12,USA-R12,United States,2021,High income,Private Insurance Led,excess_mortality,income_median
+120,United States Region 12,USA-R12,United States,2022,High income,Private Insurance Led,excess_mortality,income_median
+131,Australia Region 03,AUS-R03,Australia,2022,High income,National Health Insurance,readmission,income_median
+131,Australia Region 03,AUS-R03,Australia,2023,High income,National Health Insurance,readmission,income_median
+131,Australia Region 03,AUS-R03,Australia,2024,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2019,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2020,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2021,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2022,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2023,High income,National Health Insurance,readmission,income_median
+133,Australia Region 05,AUS-R05,Australia,2024,High income,National Health Insurance,readmission,income_median
+134,Australia Region 06,AUS-R06,Australia,2019,High income,National Health Insurance,readmission,income_median
+134,Australia Region 06,AUS-R06,Australia,2020,High income,National Health Insurance,readmission,income_median
+134,Australia Region 06,AUS-R06,Australia,2021,High income,National Health Insurance,readmission,income_median
+134,Australia Region 06,AUS-R06,Australia,2022,High income,National Health Insurance,readmission,income_median
+134,Australia Region 06,AUS-R06,Australia,2024,High income,National Health Insurance,readmission,income_median
+135,Australia Region 07,AUS-R07,Australia,2021,High income,National Health Insurance,readmission,income_median
+135,Australia Region 07,AUS-R07,Australia,2022,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2019,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2020,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2021,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2022,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2023,High income,National Health Insurance,readmission,income_median
+136,Australia Region 08,AUS-R08,Australia,2024,High income,National Health Insurance,readmission,income_median
+46,Austria Region 02,AUT-R02,Austria,2019,High income,Bismarck,readmission,income_median
+46,Austria Region 02,AUT-R02,Austria,2023,High income,Bismarck,readmission,income_median
+46,Austria Region 02,AUT-R02,Austria,2024,High income,Bismarck,readmission,income_median
+47,Austria Region 03,AUT-R03,Austria,2022,High income,Bismarck,readmission,income_median
+47,Austria Region 03,AUT-R03,Austria,2024,High income,Bismarck,readmission,income_median
+48,Austria Region 04,AUT-R04,Austria,2023,High income,Bismarck,readmission,income_median
+48,Austria Region 04,AUT-R04,Austria,2024,High income,Bismarck,readmission,income_median
+49,Austria Region 05,AUT-R05,Austria,2022,High income,Bismarck,readmission,income_median
+50,Austria Region 06,AUT-R06,Austria,2023,High income,Bismarck,readmission,income_median
+51,Austria Region 07,AUT-R07,Austria,2021,High income,Bismarck,readmission,income_median
+51,Austria Region 07,AUT-R07,Austria,2022,High income,Bismarck,readmission,income_median
+51,Austria Region 07,AUT-R07,Austria,2023,High income,Bismarck,readmission,income_median
+51,Austria Region 07,AUT-R07,Austria,2024,High income,Bismarck,readmission,income_median
+52,Austria Region 08,AUT-R08,Austria,2022,High income,Bismarck,readmission,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2020,Upper middle income,Beveridge,readmission,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2021,Upper middle income,Beveridge,readmission,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2022,Upper middle income,Beveridge,readmission,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2023,Upper middle income,Beveridge,readmission,income_median
+161,Brazil Region 01,BRA-R01,Brazil,2024,Upper middle income,Beveridge,readmission,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2020,Upper middle income,Beveridge,readmission,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2022,Upper middle income,Beveridge,readmission,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2023,Upper middle income,Beveridge,readmission,income_median
+162,Brazil Region 02,BRA-R02,Brazil,2024,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2019,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2020,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2021,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2022,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2023,Upper middle income,Beveridge,readmission,income_median
+163,Brazil Region 03,BRA-R03,Brazil,2024,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2019,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2020,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2021,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2022,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2023,Upper middle income,Beveridge,readmission,income_median
+164,Brazil Region 04,BRA-R04,Brazil,2024,Upper middle income,Beveridge,readmission,income_median
+121,Canada Region 01,CAN-R01,Canada,2022,High income,National Health Insurance,readmission,income_median
+121,Canada Region 01,CAN-R01,Canada,2023,High income,National Health Insurance,readmission,income_median
+121,Canada Region 01,CAN-R01,Canada,2024,High income,National Health Insurance,readmission,income_median
+122,Canada Region 02,CAN-R02,Canada,2022,High income,National Health Insurance,readmission,income_median
+122,Canada Region 02,CAN-R02,Canada,2024,High income,National Health Insurance,readmission,income_median
+123,Canada Region 03,CAN-R03,Canada,2022,High income,National Health Insurance,readmission,income_median
+123,Canada Region 03,CAN-R03,Canada,2023,High income,National Health Insurance,readmission,income_median
+123,Canada Region 03,CAN-R03,Canada,2024,High income,National Health Insurance,readmission,income_median
+124,Canada Region 04,CAN-R04,Canada,2022,High income,National Health Insurance,readmission,income_median
+124,Canada Region 04,CAN-R04,Canada,2023,High income,National Health Insurance,readmission,income_median
+124,Canada Region 04,CAN-R04,Canada,2024,High income,National Health Insurance,readmission,income_median
+125,Canada Region 05,CAN-R05,Canada,2023,High income,National Health Insurance,readmission,income_median
+125,Canada Region 05,CAN-R05,Canada,2024,High income,National Health Insurance,readmission,income_median
+128,Canada Region 08,CAN-R08,Canada,2022,High income,National Health Insurance,readmission,income_median
+128,Canada Region 08,CAN-R08,Canada,2023,High income,National Health Insurance,readmission,income_median
+128,Canada Region 08,CAN-R08,Canada,2024,High income,National Health Insurance,readmission,income_median
+173,China Region 01,CHN-R01,China,2022,Upper middle income,National Health Insurance,readmission,income_median
+173,China Region 01,CHN-R01,China,2023,Upper middle income,National Health Insurance,readmission,income_median
+173,China Region 01,CHN-R01,China,2024,Upper middle income,National Health Insurance,readmission,income_median
+175,China Region 03,CHN-R03,China,2022,Upper middle income,National Health Insurance,readmission,income_median
+175,China Region 03,CHN-R03,China,2023,Upper middle income,National Health Insurance,readmission,income_median
+175,China Region 03,CHN-R03,China,2024,Upper middle income,National Health Insurance,readmission,income_median
+176,China Region 04,CHN-R04,China,2024,Upper middle income,National Health Insurance,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2019,High income,Beveridge,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2020,High income,Beveridge,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2021,High income,Beveridge,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2022,High income,Beveridge,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2023,High income,Beveridge,readmission,income_median
+77,Denmark Region 01,DNK-R01,Denmark,2024,High income,Beveridge,readmission,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2019,High income,Beveridge,readmission,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2020,High income,Beveridge,readmission,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2022,High income,Beveridge,readmission,income_median
+78,Denmark Region 02,DNK-R02,Denmark,2023,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2019,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2020,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2021,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2022,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2023,High income,Beveridge,readmission,income_median
+79,Denmark Region 03,DNK-R03,Denmark,2024,High income,Beveridge,readmission,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2022,High income,Beveridge,readmission,income_median
+80,Denmark Region 04,DNK-R04,Denmark,2024,High income,Beveridge,readmission,income_median
+81,Denmark Region 05,DNK-R05,Denmark,2022,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2019,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2020,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2021,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2022,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2023,High income,Beveridge,readmission,income_median
+82,Denmark Region 06,DNK-R06,Denmark,2024,High income,Beveridge,readmission,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2020,High income,Beveridge,readmission,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2021,High income,Beveridge,readmission,income_median
+83,Denmark Region 07,DNK-R07,Denmark,2023,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2019,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2020,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2021,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2022,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2023,High income,Beveridge,readmission,income_median
+84,Denmark Region 08,DNK-R08,Denmark,2024,High income,Beveridge,readmission,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2019,Lower middle income,Out-of-Pocket Led,readmission,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2021,Lower middle income,Out-of-Pocket Led,readmission,income_median
+193,Egypt Region 01,EGY-R01,Egypt,2022,Lower middle income,Out-of-Pocket Led,readmission,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2019,Lower middle income,Out-of-Pocket Led,readmission,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2020,Lower middle income,Out-of-Pocket Led,readmission,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2021,Lower middle income,Out-of-Pocket Led,readmission,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2023,Lower middle income,Out-of-Pocket Led,readmission,income_median
+194,Egypt Region 02,EGY-R02,Egypt,2024,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2019,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2020,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2021,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2022,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2023,Lower middle income,Out-of-Pocket Led,readmission,income_median
+196,Egypt Region 04,EGY-R04,Egypt,2024,Lower middle income,Out-of-Pocket Led,readmission,income_median
+88,Finland Region 04,FIN-R04,Finland,2024,High income,Beveridge,readmission,income_median
+89,Finland Region 05,FIN-R05,Finland,2024,High income,Beveridge,readmission,income_median
+25,France Region 05,FRA-R05,France,2024,High income,Bismarck,readmission,income_median
+29,Germany Region 01,DEU-R01,Germany,2021,High income,Bismarck,readmission,income_median
+30,Germany Region 02,DEU-R02,Germany,2021,High income,Bismarck,readmission,income_median
+30,Germany Region 02,DEU-R02,Germany,2022,High income,Bismarck,readmission,income_median
+30,Germany Region 02,DEU-R02,Germany,2023,High income,Bismarck,readmission,income_median
+30,Germany Region 02,DEU-R02,Germany,2024,High income,Bismarck,readmission,income_median
+31,Germany Region 03,DEU-R03,Germany,2020,High income,Bismarck,readmission,income_median
+31,Germany Region 03,DEU-R03,Germany,2021,High income,Bismarck,readmission,income_median
+31,Germany Region 03,DEU-R03,Germany,2022,High income,Bismarck,readmission,income_median
+31,Germany Region 03,DEU-R03,Germany,2024,High income,Bismarck,readmission,income_median
+32,Germany Region 04,DEU-R04,Germany,2021,High income,Bismarck,readmission,income_median
+32,Germany Region 04,DEU-R04,Germany,2022,High income,Bismarck,readmission,income_median
+32,Germany Region 04,DEU-R04,Germany,2024,High income,Bismarck,readmission,income_median
+34,Germany Region 06,DEU-R06,Germany,2023,High income,Bismarck,readmission,income_median
+34,Germany Region 06,DEU-R06,Germany,2024,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2019,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2020,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2021,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2022,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2023,High income,Bismarck,readmission,income_median
+35,Germany Region 07,DEU-R07,Germany,2024,High income,Bismarck,readmission,income_median
+36,Germany Region 08,DEU-R08,Germany,2020,High income,Bismarck,readmission,income_median
+36,Germany Region 08,DEU-R08,Germany,2021,High income,Bismarck,readmission,income_median
+36,Germany Region 08,DEU-R08,Germany,2022,High income,Bismarck,readmission,income_median
+36,Germany Region 08,DEU-R08,Germany,2023,High income,Bismarck,readmission,income_median
+36,Germany Region 08,DEU-R08,Germany,2024,High income,Bismarck,readmission,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2020,High income,Beveridge,readmission,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2021,High income,Beveridge,readmission,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2022,High income,Beveridge,readmission,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2023,High income,Beveridge,readmission,income_median
+14,Ireland Region 02,IRL-R02,Ireland,2024,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2019,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2020,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2021,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2022,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2023,High income,Beveridge,readmission,income_median
+15,Ireland Region 03,IRL-R03,Ireland,2024,High income,Beveridge,readmission,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2022,High income,Beveridge,readmission,income_median
+18,Ireland Region 06,IRL-R06,Ireland,2024,High income,Beveridge,readmission,income_median
+20,Ireland Region 08,IRL-R08,Ireland,2023,High income,Beveridge,readmission,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2021,Lower middle income,National Health Insurance,readmission,income_median
+189,Kenya Region 01,KEN-R01,Kenya,2023,Lower middle income,National Health Insurance,readmission,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2020,Lower middle income,National Health Insurance,readmission,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2021,Lower middle income,National Health Insurance,readmission,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2022,Lower middle income,National Health Insurance,readmission,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2023,Lower middle income,National Health Insurance,readmission,income_median
+190,Kenya Region 02,KEN-R02,Kenya,2024,Lower middle income,National Health Insurance,readmission,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2021,Lower middle income,National Health Insurance,readmission,income_median
+192,Kenya Region 04,KEN-R04,Kenya,2023,Lower middle income,National Health Insurance,readmission,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2021,Low income,Beveridge,readmission,income_median
+205,Malawi Region 01,MWI-R01,Malawi,2022,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2019,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2020,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2021,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2022,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2023,Low income,Beveridge,readmission,income_median
+206,Malawi Region 02,MWI-R02,Malawi,2024,Low income,Beveridge,readmission,income_median
+208,Malawi Region 04,MWI-R04,Malawi,2022,Low income,Beveridge,readmission,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2022,Upper middle income,Bismarck,readmission,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2023,Upper middle income,Bismarck,readmission,income_median
+168,Mexico Region 04,MEX-R04,Mexico,2024,Upper middle income,Bismarck,readmission,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2022,High income,Bismarck,readmission,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2023,High income,Bismarck,readmission,income_median
+38,Netherlands Region 02,NLD-R02,Netherlands,2024,High income,Bismarck,readmission,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2022,High income,Bismarck,readmission,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2023,High income,Bismarck,readmission,income_median
+40,Netherlands Region 04,NLD-R04,Netherlands,2024,High income,Bismarck,readmission,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2021,High income,Bismarck,readmission,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2022,High income,Bismarck,readmission,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2023,High income,Bismarck,readmission,income_median
+41,Netherlands Region 05,NLD-R05,Netherlands,2024,High income,Bismarck,readmission,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2021,High income,Bismarck,readmission,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2022,High income,Bismarck,readmission,income_median
+43,Netherlands Region 07,NLD-R07,Netherlands,2024,High income,Bismarck,readmission,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2020,High income,Bismarck,readmission,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2021,High income,Bismarck,readmission,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2023,High income,Bismarck,readmission,income_median
+44,Netherlands Region 08,NLD-R08,Netherlands,2024,High income,Bismarck,readmission,income_median
+186,Nigeria Region 02,NGA-R02,Nigeria,2023,Lower middle income,Out-of-Pocket Led,readmission,income_median
+186,Nigeria Region 02,NGA-R02,Nigeria,2024,Lower middle income,Out-of-Pocket Led,readmission,income_median
+188,Nigeria Region 04,NGA-R04,Nigeria,2024,Lower middle income,Out-of-Pocket Led,readmission,income_median
+69,Norway Region 01,NOR-R01,Norway,2019,High income,Beveridge,readmission,income_median
+69,Norway Region 01,NOR-R01,Norway,2020,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2019,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2020,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2021,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2022,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2023,High income,Beveridge,readmission,income_median
+70,Norway Region 02,NOR-R02,Norway,2024,High income,Beveridge,readmission,income_median
+71,Norway Region 03,NOR-R03,Norway,2021,High income,Beveridge,readmission,income_median
+71,Norway Region 03,NOR-R03,Norway,2024,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2019,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2020,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2021,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2022,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2023,High income,Beveridge,readmission,income_median
+74,Norway Region 06,NOR-R06,Norway,2024,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2019,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2020,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2021,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2022,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2023,High income,Beveridge,readmission,income_median
+75,Norway Region 07,NOR-R07,Norway,2024,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2019,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2020,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2021,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2022,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2023,High income,Beveridge,readmission,income_median
+76,Norway Region 08,NOR-R08,Norway,2024,High income,Beveridge,readmission,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2020,Low income,National Health Insurance,readmission,income_median
+210,Rwanda Region 02,RWA-R02,Rwanda,2024,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2019,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2020,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2021,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2022,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2023,Low income,National Health Insurance,readmission,income_median
+211,Rwanda Region 03,RWA-R03,Rwanda,2024,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2019,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2020,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2021,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2022,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2023,Low income,National Health Insurance,readmission,income_median
+212,Rwanda Region 04,RWA-R04,Rwanda,2024,Low income,National Health Insurance,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2019,High income,Beveridge,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2020,High income,Beveridge,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2021,High income,Beveridge,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2022,High income,Beveridge,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2023,High income,Beveridge,readmission,income_median
+63,Sweden Region 03,SWE-R03,Sweden,2024,High income,Beveridge,readmission,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2021,High income,Beveridge,readmission,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2022,High income,Beveridge,readmission,income_median
+64,Sweden Region 04,SWE-R04,Sweden,2024,High income,Beveridge,readmission,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2021,High income,Beveridge,readmission,income_median
+65,Sweden Region 05,SWE-R05,Sweden,2022,High income,Beveridge,readmission,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2020,High income,Bismarck,readmission,income_median
+53,Switzerland Region 01,CHE-R01,Switzerland,2021,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2019,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2020,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2021,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2022,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2023,High income,Bismarck,readmission,income_median
+55,Switzerland Region 03,CHE-R03,Switzerland,2024,High income,Bismarck,readmission,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2021,High income,Bismarck,readmission,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2022,High income,Bismarck,readmission,income_median
+57,Switzerland Region 05,CHE-R05,Switzerland,2023,High income,Bismarck,readmission,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2020,High income,Bismarck,readmission,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2021,High income,Bismarck,readmission,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2022,High income,Bismarck,readmission,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2023,High income,Bismarck,readmission,income_median
+58,Switzerland Region 06,CHE-R06,Switzerland,2024,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2019,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2020,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2021,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2022,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2023,High income,Bismarck,readmission,income_median
+59,Switzerland Region 07,CHE-R07,Switzerland,2024,High income,Bismarck,readmission,income_median
+203,Uganda Region 03,UGA-R03,Uganda,2024,Low income,Out-of-Pocket Led,readmission,income_median
+109,United States Region 01,USA-R01,United States,2020,High income,Private Insurance Led,readmission,income_median
+109,United States Region 01,USA-R01,United States,2021,High income,Private Insurance Led,readmission,income_median
+109,United States Region 01,USA-R01,United States,2022,High income,Private Insurance Led,readmission,income_median
+109,United States Region 01,USA-R01,United States,2023,High income,Private Insurance Led,readmission,income_median
+109,United States Region 01,USA-R01,United States,2024,High income,Private Insurance Led,readmission,income_median
+110,United States Region 02,USA-R02,United States,2019,High income,Private Insurance Led,readmission,income_median
+110,United States Region 02,USA-R02,United States,2020,High income,Private Insurance Led,readmission,income_median
+110,United States Region 02,USA-R02,United States,2022,High income,Private Insurance Led,readmission,income_median
+110,United States Region 02,USA-R02,United States,2023,High income,Private Insurance Led,readmission,income_median
+110,United States Region 02,USA-R02,United States,2024,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2019,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2020,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2021,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2022,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2023,High income,Private Insurance Led,readmission,income_median
+112,United States Region 04,USA-R04,United States,2024,High income,Private Insurance Led,readmission,income_median
+115,United States Region 07,USA-R07,United States,2021,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2019,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2020,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2021,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2022,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2023,High income,Private Insurance Led,readmission,income_median
+116,United States Region 08,USA-R08,United States,2024,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2019,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2020,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2021,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2022,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2023,High income,Private Insurance Led,readmission,income_median
+118,United States Region 10,USA-R10,United States,2024,High income,Private Insurance Led,readmission,income_median
+119,United States Region 11,USA-R11,United States,2019,High income,Private Insurance Led,readmission,income_median
+119,United States Region 11,USA-R11,United States,2020,High income,Private Insurance Led,readmission,income_median
+119,United States Region 11,USA-R11,United States,2023,High income,Private Insurance Led,readmission,income_median
