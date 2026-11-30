@@ -31,7 +31,15 @@ A synthetic, clearly-labeled hospital pharmacy inventory dataset with 7 built fe
 **Validation:** stock arithmetic, expired-batch waste values, seasonality, and cross-location transfer logic independently verified against known, deliberately-built test cases (5/5 matched). Forecasting method separately re-verified against raw data at each iteration (method swap, then guard), including a 24-window historical sweep — see `src/forecast_mixed.py` for the honest performance caveats (the rule is regime-dependent, not uniformly better).
 
 ## ui/
-A single static showcase dashboard (`ui/index.html`) covering both solutions side by side. Self-contained HTML/CSS/JS, no build step — open directly in a browser. Figures are pulled from each solution's `outputs/` CSVs.
+A single-page React showcase presenting the whole system as one continuous loop: a rotating 3D globe where workforce strain shows up (the 32 countries with data are lit), the region panels with the four strain factors, and the medicine supply planning that answers it. Vite + React + three.js, no backend; all figures are pre-processed at build time from each solution's `outputs/` CSVs into `ui/src/data/app-data.json` (see `ui/scripts/build_ui_data.py`).
+
+```bash
+cd ui
+npm install
+npm run dev      # or: npm run build && npm run preview
+```
+
+See `ui/README.md` for the full data provenance per screen, the known gaps (stated plainly), and the 60fps notes and test hooks.
 
 ## How the two solutions connect
 Solution 2 identifies which regions show the strongest signs of system-level resource strain. Solution 1 is the operational tool that would be deployed in exactly those regions to reduce medicine/supply waste specifically. This is a narrative link, not a data link — the two solutions use entirely separate datasets and share no joins, keys, or pipeline code.
